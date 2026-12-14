@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="446" viewBox="0 0 1000 446">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6E748C"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#FF4D5B"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="996" height="442" rx="22" fill="#0E1116" stroke="#262C38" stroke-width="1.5"/>
+  <rect x="28" y="22" width="6" height="18" rx="3" fill="#FF4D5B"/>
+  <text x="44" y="36" fill="#9CA0B3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="12" font-weight="600" letter-spacing="0.8">SYSTEM ARCHITECTURE  ·  50 Hz ON-CHIP INFERENCE &amp; 15-SLOT CARTRIDGE ENGINE</text>
+
+  <rect x="28" y="62" width="244" height="158" rx="16" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <rect x="44" y="78" width="96" height="22" rx="6" fill="#2B1E17"/>
+  <text x="92" y="93" text-anchor="middle" fill="#FF8842" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="600">RL · PYTHON</text>
+  <text x="44" y="124" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15.5" font-weight="700">强化学习训练 (rl/)</text>
+  <text x="44" y="149" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· mjlab + rsl_rl · 14 个 Oxbot 任务</text>
+  <text x="44" y="171" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· V1 实测惯量与 HD-1910 执行器模型</text>
+  <text x="44" y="193" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 导出带观测归一化的 61→14 ONNX</text>
+
+  <line x1="150" y1="220" x2="150" y2="254" stroke="#6E748C" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="98" y="227" width="104" height="19" rx="9" fill="#14161E"/>
+  <text x="150" y="240" text-anchor="middle" fill="#9CA0B3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11">导出 .onnx</text>
+
+  <rect x="28" y="260" width="244" height="158" rx="16" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <rect x="44" y="276" width="112" height="22" rx="6" fill="#2D161C"/>
+  <text x="100" y="291" text-anchor="middle" fill="#FF4D5B" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="600">CHROME · CLI</text>
+  <text x="44" y="322" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15.5" font-weight="700">网页配置器 (dashboard/)</text>
+  <text x="44" y="347" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 本地校验图结构并量化为 int8-g32</text>
+  <text x="44" y="369" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 生成自检向量，按槽独立写入主控</text>
+  <text x="44" y="391" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 三维引导标定 · 虚拟遥控 · 音库烧录</text>
+
+  <rect x="334" y="56" width="332" height="366" rx="20" fill="#0D0E14" stroke="#E51D2D" stroke-width="1.6"/>
+  <text x="356" y="84" fill="#F5F6FA" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="16" font-weight="700">FLOW AIO45 飞控主控</text>
+  <rect x="546" y="67" width="100" height="23" rx="11" fill="#E51D2D"/>
+  <text x="596" y="82.5" text-anchor="middle" fill="#FFFFFF" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="600">AT32F435</text>
+
+  <rect x="352" y="100" width="296" height="104" rx="13" fill="#171923" stroke="#2C3042" stroke-width="1"/>
+  <text x="368" y="122" fill="#F5F6FA" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="13.2" font-weight="700">片外 8 MB Flash · 15 个独立模型槽</text>
+  <rect x="368" y="134" width="88" height="28" rx="7" fill="#E51D2D"/>
+  <text x="412" y="152" text-anchor="middle" fill="#FFFFFF" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.2" font-weight="700">槽 0 · 主步态</text>
+  <rect x="461" y="134" width="53" height="28" rx="7" fill="#2F3447" stroke="#F26B1D" stroke-width="1"/>
+  <text x="487.5" y="152" text-anchor="middle" fill="#FFB084" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600">1 啄地</text>
+  <rect x="519" y="134" width="53" height="28" rx="7" fill="#2F3447" stroke="#F26B1D" stroke-width="1"/>
+  <text x="545.5" y="152" text-anchor="middle" fill="#FFB084" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600">2 翻滚</text>
+  <rect x="577" y="134" width="57" height="28" rx="7" fill="#2F3447" stroke="#5A607A" stroke-width="1"/>
+  <text x="605.5" y="152" text-anchor="middle" fill="#C9CEE0" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11">3..14</text>
+  <text x="368" y="186" fill="#9EA3B8" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.2">固件、标定、配音与各动作槽彼此独立，互不覆盖</text>
+
+  <line x1="500" y1="206" x2="500" y2="230" stroke="#FF5A67" stroke-width="1.8" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+  <text x="512" y="222" fill="#FF858F" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11">步态常驻 / 75 ms 热切动作</text>
+
+  <rect x="352" y="234" width="296" height="106" rx="13" fill="#171923" stroke="#2C3042" stroke-width="1"/>
+  <text x="368" y="256" fill="#F5F6FA" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="13.2" font-weight="700">50 Hz 裸机控制环 (448 KB SRAM)</text>
+  <rect x="368" y="268" width="264" height="28" rx="7" fill="#151720"/>
+  <text x="500" y="286" text-anchor="middle" fill="#8CE3B9" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11.3" font-weight="600">61 维观测 → 4×Gemm/ELU → 14 轴目标</text>
+  <text x="368" y="320" fill="#9EA3B8" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.2">第 15 轴嘴舵机独立时序 · 6.6V 欠压与跌倒自起保护</text>
+
+  <rect x="352" y="352" width="296" height="54" rx="12" fill="#12141C" stroke="#2C3042" stroke-width="1"/>
+  <text x="500" y="373" text-anchor="middle" fill="#F5F6FA" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.8" font-weight="600">统一 OX 二进制协议 (CRC16 · 21 条命令)</text>
+  <text x="500" y="394" text-anchor="middle" fill="#9EA3B8" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11">USB-C   ·   BLE 蓝牙   ·   UART7 (9600 / 1.5M)</text>
+
+  <rect x="728" y="62" width="244" height="106" rx="16" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <text x="744" y="92" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15" font-weight="700">板载惯导与无线遥控</text>
+  <text x="744" y="117" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· ICM-42688-P（重力向量 + 角速度）</text>
+  <text x="744" y="140" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 板载 ELRS 2.4G 接收机（CRSF）</text>
+
+  <rect x="728" y="186" width="244" height="114" rx="16" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <text x="744" y="216" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15" font-weight="700">15 × 飞特 HD-1910 舵机</text>
+  <text x="744" y="241" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 1 Mbaud 单线半双工串接三支路</text>
+  <text x="744" y="263" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 左 20–24 · 右 10–14 · 头颈 30–34</text>
+  <text x="744" y="285" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 回传位置、速度、电压与温度</text>
+
+  <rect x="728" y="318" width="244" height="100" rx="16" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <text x="744" y="347" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15" font-weight="700">发声系统 / 外脑扩展 (UART7)</text>
+  <text x="744" y="372" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 默认：YX9100 + 喇叭（95 段音库）</text>
+  <text x="744" y="395" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 可切：树莓派 / Radxa 高速串口控制</text>
+
+  <path d="M 272 316 L 304 316 L 304 152 L 330 152" fill="none" stroke="#FF4D5B" stroke-width="1.8" marker-end="url(#arr-red)"/>
+  <line x1="274" y1="378" x2="330" y2="378" stroke="#6E748C" stroke-width="1.8" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <path d="M 728 115 L 696 115 L 696 248 L 670 248" fill="none" stroke="#6E748C" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="670" y1="280" x2="724" y2="280" stroke="#FF4D5B" stroke-width="1.8" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+  <line x1="670" y1="378" x2="724" y2="378" stroke="#6E748C" stroke-width="1.8" marker-start="url(#arr)" marker-end="url(#arr)"/>
+</svg>

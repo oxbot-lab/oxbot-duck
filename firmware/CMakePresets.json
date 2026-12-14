@@ -1,0 +1,34 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 25, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "firmware",
+      "hidden": true,
+      "description": "Firmware image, build/<preset>/duck-onboard.bin. Any option of CMakeLists.txt with -D; another build directory with -B.",
+      "generator": "Ninja",
+      "toolchainFile": "${sourceDir}/cmake/arm-none-eabi.cmake",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "environment": { "CFLAGS": null, "LDFLAGS": null },
+      "cacheVariables": { "WEIGHTS": "int8-g32" }
+    },
+    {
+      "name": "flow-aio45",
+      "inherits": "firmware",
+      "displayName": "the firmware: walk_ox1120_8000, int8-g32, the two ducks' calibration defaults"
+    },
+    {
+      "name": "host",
+      "displayName": "Mac: unit tests and the STATUS check (ctest), model files, web",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/host"
+    }
+  ],
+  "buildPresets": [
+    { "name": "flow-aio45", "configurePreset": "flow-aio45" },
+    { "name": "host", "configurePreset": "host" }
+  ],
+  "testPresets": [
+    { "name": "host", "configurePreset": "host", "output": { "outputOnFailure": true } }
+  ]
+}

@@ -1,0 +1,85 @@
+// SPDX-License-Identifier: MIT
+/*
+ * ReSpeaker 2-Mics Pi HAT V2.0 (TI TLV320AIC3104) on Radxa ZERO 3W / 3E (RK3566)
+ * for Radxa Official OS (rsdk).
+ *
+ * Attaches TLV320AIC3104 (@ 0x18) to `/i2c-pin3-5` created by
+ * `oxduck-i2c-pin3-5.dts`. Installed as
+ * `/boot/dtbo/radxa-zero3-respeaker-2mic-v2.dtbo` so it sorts lexicographically
+ * after `/boot/dtbo/radxa-zero3-i2c-gpio-pin3-5.dtbo` in extlinux.conf.
+ */
+
+/dts-v1/;
+/plugin/;
+
+/ {
+	metadata {
+		title = "ReSpeaker 2-Mics Pi HAT V2.0 (on i2c-pin3-5)";
+		compatible = "radxa,zero3", "radxa,zero-3w", "rockchip,rk3566";
+		category = "audio";
+		exclusive = "i2s3_2ch";
+		description = "TLV320AIC3104 on i2c-pin3-5 @0x18, I2S3 M0 pins 12/35/38/40.";
+	};
+
+	fragment@0 {
+		target-path = "/";
+		__overlay__ {
+			respeaker_mclk: respeaker-mclk {
+				compatible = "fixed-clock";
+				#clock-cells = <0>;
+				clock-frequency = <24576000>;
+				clock-output-names = "respeaker_mclk";
+			};
+
+			sound-respeaker {
+				compatible = "simple-audio-card";
+				simple-audio-card,name = "seeed2micvoicec";
+				simple-audio-card,format = "i2s";
+				simple-audio-card,bitclock-master = <&respeaker_codec_dai>;
+				simple-audio-card,frame-master = <&respeaker_codec_dai>;
+				simple-audio-card,widgets =
+					"Headphone", "Headphone Jack",
+					"Line", "Line In";
+				simple-audio-card,routing =
+					"Headphone Jack", "HPLOUT",
+					"Headphone Jack", "HPROUT",
+					"LINE1L", "Line In",
+					"LINE1R", "Line In";
+				status = "okay";
+
+				simple-audio-card,cpu {
+					sound-dai = <&i2s3_2ch>;
+				};
+
+				respeaker_codec_dai: simple-audio-card,codec {
+					sound-dai = <&tlv320aic3104>;
+					clocks = <&respeaker_mclk>;
+				};
+			};
+		};
+	};
+
+	fragment@1 {
+		target-path = "/i2c-pin3-5";
+		__overlay__ {
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			tlv320aic3104: audio-codec@18 {
+				compatible = "ti,tlv320aic3104";
+				reg = <0x18>;
+				#sound-dai-cells = <0>;
+				ai3x-micbias-vg = <2>;
+			};
+		};
+	};
+
+	fragment@2 {
+		target = <&i2s3_2ch>;
+		__overlay__ {
+			pinctrl-names = "default";
+			pinctrl-0 = <&i2s3m0_sclk &i2s3m0_lrck &i2s3m0_sdi &i2s3m0_sdo>;
+			status = "okay";
+		};
+	};
+};

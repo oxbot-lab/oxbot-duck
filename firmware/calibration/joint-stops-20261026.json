@@ -1,0 +1,15 @@
+{
+  "robot": "second build (AIO45 flat inside the body)",
+  "measured": "2026-10-26 torque-off hand sweeps onto both hard stops, after re-seating 11, 12, 22 and 24",
+  "not_measured": "12, 22 (hip pitch) and the head (30-34)",
+  "stops_raw": {
+    "10": [562, 3083],
+    "11": [1544, 2079],
+    "13": [1406, 3629],
+    "14": [1767, 3557],
+    "20": [1151, 3462],
+    "21": [3395, 3962],
+    "23": [779, 3055],
+    "24": [436, 2195]
+  }
+}

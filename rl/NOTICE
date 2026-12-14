@@ -1,0 +1,15 @@
+Oxbot Duck reinforcement learning module
+Pollen Robotics Microduck RL. Copyright Pollen Robotics. Apache License 2.0 for
+software and MJCF; see LICENSE-MODELS.md for the separately licensed STL files.
+https://github.com/pollen-robotics/microduck_rl/tree/e3b30dda70177647781a87e5b37ee48e658cc756
+
+Oxbot Duck adapted the training package, tasks, release tools, regression
+tests, actuator configuration and model paths for its hardware. Expressive
+motion code and the Tremendous trajectory are from the upstream expressive
+motions branch (4dd6989); the local task registration and hardware configuration
+are adaptations. The upstream trajectory is distributed with its original data.
+https://github.com/pollen-robotics/microduck_rl/tree/4dd6989ac3d156b9c002c3ac5d98c3c7dbb8f143
+
+Official Pollen Robotics meshes retain their model license. The Duck V1 visual
+meshes and shoe collision hulls derive from the Oxbot Duck print files. See
+LICENSE-MODELS.md for model license coverage.

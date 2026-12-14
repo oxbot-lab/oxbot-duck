@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236">
+  <rect x="2" y="2" width="996" height="232" rx="22" fill="#0E1116" stroke="#262C38" stroke-width="1.5"/>
+  
+  <rect x="22" y="22" width="224" height="192" rx="18" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <rect x="22" y="42" width="5" height="36" rx="2.5" fill="#FF4D5B"/>
+  <rect x="40" y="36" width="76" height="22" rx="6" fill="#2D161C"/>
+  <text x="78" y="51" text-anchor="middle" fill="#FF4D5B" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="700">STEP 01</text>
+  <text x="228" y="51" text-anchor="end" fill="#75798E" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.5">Prepare</text>
+  <text x="40" y="84" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="17" font-weight="700">备料与打印</text>
+  <text x="40" y="114" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 15 只舵机、AIO45 与线束</text>
+  <text x="40" y="137" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 39 件机身 + 2 件标定工装</text>
+  <line x1="40" y1="156" x2="228" y2="156" stroke="#282F3D" stroke-width="1"/>
+  <text x="40" y="180" fill="#FF4D5B" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.8" font-weight="600">★ 仅鞋底用 TPU-85A，留中心螺丝</text>
+  <path d="M 252 112 L 260 118 L 252 124" fill="none" stroke="#6E748C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="266" y="22" width="224" height="192" rx="18" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <rect x="266" y="42" width="5" height="36" rx="2.5" fill="#FF8842"/>
+  <rect x="284" y="36" width="76" height="22" rx="6" fill="#2B1E17"/>
+  <text x="322" y="51" text-anchor="middle" fill="#FF8842" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="700">STEP 02</text>
+  <text x="472" y="51" text-anchor="end" fill="#75798E" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.5">Assemble</text>
+  <text x="284" y="84" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="17" font-weight="700">组装与编号</text>
+  <text x="284" y="114" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 六章 48 步三维动画跟做</text>
+  <text x="284" y="137" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 全机结构统一仅用 PT2×6 螺丝</text>
+  <line x1="284" y1="156" x2="472" y2="156" stroke="#282F3D" stroke-width="1"/>
+  <text x="284" y="180" fill="#FF8842" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.8" font-weight="600">★ 先单接设好 ID 再串线，先写音库</text>
+  <path d="M 496 112 L 504 118 L 496 124" fill="none" stroke="#6E748C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="510" y="22" width="224" height="192" rx="18" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <rect x="510" y="42" width="5" height="36" rx="2.5" fill="#FF4D5B"/>
+  <rect x="528" y="36" width="76" height="22" rx="6" fill="#2D161C"/>
+  <text x="566" y="51" text-anchor="middle" fill="#FF4D5B" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="700">STEP 03</text>
+  <text x="716" y="51" text-anchor="end" fill="#75798E" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.5">Configure</text>
+  <text x="528" y="84" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="17" font-weight="700">刷机与标定</text>
+  <text x="528" y="114" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 刷入固件并装入 0 号槽步态</text>
+  <text x="528" y="137" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 套上站姿支架与颈部夹具</text>
+  <line x1="528" y1="156" x2="716" y2="156" stroke="#282F3D" stroke-width="1"/>
+  <text x="528" y="180" fill="#FF4D5B" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.8" font-weight="600">★ 1 秒零点采样 + 放平/低头各 10s</text>
+  <path d="M 740 112 L 748 118 L 740 124" fill="none" stroke="#6E748C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="754" y="22" width="224" height="192" rx="18" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <rect x="754" y="42" width="5" height="36" rx="2.5" fill="#3FCF8E"/>
+  <rect x="772" y="36" width="76" height="22" rx="6" fill="#142922"/>
+  <text x="810" y="51" text-anchor="middle" fill="#3FCF8E" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="700">STEP 04</text>
+  <text x="960" y="51" text-anchor="end" fill="#75798E" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.5">First Walk</text>
+  <text x="772" y="84" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="17" font-weight="700">落地试走</text>
+  <text x="772" y="114" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 取下工装核对 15 轴联动方向</text>
+  <text x="772" y="137" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.2">· 先扶稳测 CH5 站起与松力</text>
+  <line x1="772" y1="156" x2="960" y2="156" stroke="#282F3D" stroke-width="1"/>
+  <text x="772" y="180" fill="#3FCF8E" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.8" font-weight="600">★ 落地行走转向，拨开关玩新动作</text>
+</svg>

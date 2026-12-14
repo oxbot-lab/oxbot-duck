@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224">
+  <rect x="2" y="2" width="996" height="220" rx="22" fill="#F2F4F7" stroke="#DDE1E8" stroke-width="1.5"/>
+  
+  <rect x="22" y="20" width="224" height="184" rx="18" fill="#FFFFFF" stroke="#E6E9F0" stroke-width="1.2"/>
+  <rect x="22" y="38" width="5" height="34" rx="2.5" fill="#E51D2D"/>
+  <rect x="40" y="32" width="92" height="22" rx="6" fill="#FFF0F2"/>
+  <text x="86" y="47" text-anchor="middle" fill="#E51D2D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="700">01 · TRAIN</text>
+  <text x="40" y="80" fill="#1D1E26" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="16" font-weight="700">PPO 仿真训练</text>
+  <rect x="40" y="94" width="188" height="24" rx="6" fill="#FFFFFF" stroke="#D5DAE8" stroke-width="1"/>
+  <text x="134" y="110" text-anchor="middle" fill="#E51D2D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="600">uv run train &lt;TASK&gt;</text>
+  <text x="40" y="144" fill="#64687A" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· 830g V1 惯量 + HD-1910 BAM</text>
+  <text x="40" y="167" fill="#64687A" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· 产出 logs/.../model_N.pt</text>
+  <path d="M 252 106 L 260 112 L 252 118" fill="none" stroke="#949AB0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="266" y="20" width="224" height="184" rx="18" fill="#FFFFFF" stroke="#E6E9F0" stroke-width="1.2"/>
+  <rect x="266" y="38" width="5" height="34" rx="2.5" fill="#E86418"/>
+  <rect x="284" y="32" width="92" height="22" rx="6" fill="#FFF4EC"/>
+  <text x="330" y="47" text-anchor="middle" fill="#E86418" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="700">02 · EXPORT</text>
+  <text x="284" y="80" fill="#1D1E26" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="16" font-weight="700">烘焙归一化导出</text>
+  <rect x="284" y="94" width="188" height="24" rx="6" fill="#FFFFFF" stroke="#D5DAE8" stroke-width="1"/>
+  <text x="378" y="110" text-anchor="middle" fill="#E86418" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="600">scripts/export.py</text>
+  <text x="284" y="144" fill="#64687A" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· Sub → Div → 4×Gemm/ELU</text>
+  <text x="284" y="167" fill="#64687A" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· 固定 61 维输入 → 14 维输出</text>
+  <path d="M 496 106 L 504 112 L 496 118" fill="none" stroke="#949AB0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="510" y="20" width="224" height="184" rx="18" fill="#FFFFFF" stroke="#E6E9F0" stroke-width="1.2"/>
+  <rect x="510" y="38" width="5" height="34" rx="2.5" fill="#E51D2D"/>
+  <rect x="528" y="32" width="92" height="22" rx="6" fill="#FFF0F2"/>
+  <text x="574" y="47" text-anchor="middle" fill="#E51D2D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="700">03 · VERIFY</text>
+  <text x="528" y="80" fill="#1D1E26" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="16" font-weight="700">逐拍数值对齐</text>
+  <rect x="528" y="94" width="188" height="24" rx="6" fill="#FFFFFF" stroke="#D5DAE8" stroke-width="1"/>
+  <text x="622" y="110" text-anchor="middle" fill="#E51D2D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="600">check_oxbot_onnx.py</text>
+  <text x="528" y="144" fill="#64687A" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· 复现同一机身与舵机环境</text>
+  <text x="528" y="167" fill="#64687A" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· 100 拍比对 ONNX / PyTorch</text>
+  <path d="M 740 106 L 748 112 L 740 118" fill="none" stroke="#949AB0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="754" y="20" width="224" height="184" rx="18" fill="#FFFFFF" stroke="#E6E9F0" stroke-width="1.2"/>
+  <rect x="754" y="38" width="5" height="34" rx="2.5" fill="#1D8A55"/>
+  <rect x="772" y="32" width="92" height="22" rx="6" fill="#ECF9F2"/>
+  <text x="818" y="47" text-anchor="middle" fill="#1D8A55" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="700">04 · DEPLOY</text>
+  <text x="772" y="80" fill="#1D1E26" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="16" font-weight="700">量化写入动作槽</text>
+  <rect x="772" y="94" width="188" height="24" rx="6" fill="#FFFFFF" stroke="#D5DAE8" stroke-width="1"/>
+  <text x="866" y="110" text-anchor="middle" fill="#1D8A55" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="600">Chrome / export_model</text>
+  <text x="772" y="144" fill="#64687A" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· int8-g32 量化 + 自检向量</text>
+  <text x="772" y="167" fill="#64687A" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· 写入槽 0..14，免重刷固件</text>
+</svg>

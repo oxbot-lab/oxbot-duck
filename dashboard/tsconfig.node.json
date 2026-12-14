@@ -1,0 +1,9 @@
+// 跑在 Node 里的代码：测试、scripts/、vite.config.ts。其余设置和 tsconfig.app.json 一样，多了 Node 的类型。
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+    "types": ["vite/client", "web-bluetooth", "w3c-web-serial", "w3c-web-usb", "node"]
+  },
+  "include": ["test", "scripts/*.ts", "vite.config.ts"]
+}

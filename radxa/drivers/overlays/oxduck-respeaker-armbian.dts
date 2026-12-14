@@ -1,0 +1,87 @@
+// SPDX-License-Identifier: MIT
+/*
+ * ReSpeaker 2-Mics Pi HAT V2.0 (TI TLV320AIC3104) + Software I2C on pins 3/5
+ * for Radxa ZERO 3W / 3E (RK3566) running Armbian (6.1.x-vendor-rk35xx).
+ *
+ * Adapted from Seeed-Studio/seeed-linux-dtoverlays
+ * overlays/rpi/respeaker-2mic-v2_0-overlay.dts (MIT, Copyright (C) 2024 Seeed Studio).
+ *
+ * Bus design:
+ *   - Pins 3/5 (GPIO1_A0/A1): bit-banged i2c-gpio bus `i2c-pin3-5` (~200 kHz)
+ *     so hardware I2C3 remains on mux M1 for the onboard FUSB302 USB-C chip (3-0022).
+ *     Hosts TLV320AIC3104 (@ 0x18) and VL53L5CX ToF (@ 0x29 via HAT Grove J3).
+ *   - Pins 12/35/38/40: I2S3 mux M0 (SCLK/LRCK/SDI/SDO). The HAT's onboard
+ *     24.576 MHz crystal drives BCLK/LRCK (codec master, SoC consumer); pin 13
+ *     (MCLK) is not claimed.
+ */
+
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "radxa,zero-3w", "radxa,zero3", "rockchip,rk3566";
+
+	fragment@0 {
+		target-path = "/";
+		__overlay__ {
+			respeaker_mclk: respeaker-mclk {
+				compatible = "fixed-clock";
+				#clock-cells = <0>;
+				clock-frequency = <24576000>;
+				clock-output-names = "respeaker_mclk";
+			};
+
+			i2c-pin3-5 {
+				compatible = "i2c-gpio";
+				sda-gpios = <&gpio1 0 6>;
+				scl-gpios = <&gpio1 1 6>;
+				i2c-gpio,delay-us = <2>;	/* ~200 kHz nominal */
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "okay";
+
+				tlv320aic3104: audio-codec@18 {
+					compatible = "ti,tlv320aic3104";
+					reg = <0x18>;
+					#sound-dai-cells = <0>;
+					ai3x-micbias-vg = <2>;	/* MICBIAS 2.5 V */
+				};
+			};
+
+			sound-respeaker {
+				compatible = "simple-audio-card";
+				simple-audio-card,name = "seeed2micvoicec";
+				simple-audio-card,format = "i2s";
+				simple-audio-card,bitclock-master = <&respeaker_codec_dai>;
+				simple-audio-card,frame-master = <&respeaker_codec_dai>;
+				simple-audio-card,widgets =
+					"Headphone", "Headphone Jack",
+					"Line", "Line In";
+				simple-audio-card,routing =
+					"Headphone Jack", "HPLOUT",
+					"Headphone Jack", "HPROUT",
+					"LINE1L", "Line In",
+					"LINE1R", "Line In";
+				status = "okay";
+
+				simple-audio-card,cpu {
+					sound-dai = <&i2s3_2ch>;
+				};
+
+				respeaker_codec_dai: simple-audio-card,codec {
+					sound-dai = <&tlv320aic3104>;
+					clocks = <&respeaker_mclk>;
+				};
+			};
+		};
+	};
+
+	fragment@1 {
+		target = <&i2s3_2ch>;
+		__overlay__ {
+			pinctrl-names = "default";
+			pinctrl-0 = <&i2s3m0_sclk &i2s3m0_lrck &i2s3m0_sdi &i2s3m0_sdo>;
+			status = "okay";
+		};
+	};
+};

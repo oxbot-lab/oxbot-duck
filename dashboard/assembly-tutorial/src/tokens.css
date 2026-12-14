@@ -1,0 +1,58 @@
+/* Oxbot Duck design tokens — the only place colours, fonts, radii and shadows are defined.
+   Values marked "oxbot.cn" were measured from the live site's CSS on 2026-11-18 (they are not an
+   official brand guide). Everything else is an Oxbot Duck choice. */
+:root {
+  /* Accent — oxbot.cn --accent-primary. The site has no separate hover colour; this one is Oxbot Duck-derived. */
+  --color-accent: #d6001c;
+  --color-accent-hover: #b00017;
+  --color-accent-soft: rgba(214, 0, 28, 0.08);
+  --color-accent-ring: rgba(214, 0, 28, 0.28);
+
+  /* Text — oxbot.cn --text-pure / --text-primary / --text-secondary / --text-muted */
+  --color-text-strong: #111827;
+  --color-text: #1f2937;
+  --color-text-secondary: #4b5563;
+  --color-text-muted: #6b7280;
+  --color-text-on-accent: #ffffff;
+
+  /* Surfaces — oxbot.cn body background, --bg-surface, --bg-surface-elevated, border colour */
+  --color-bg: #f9fafb;
+  --color-surface: #ffffff;
+  --color-surface-raised: #f1f5f9;
+  --color-border: #e5e7eb;
+  --color-border-strong: #d1d5db;
+
+  /* 3D viewport: light grey so white printed shells stay readable (Oxbot Duck) */
+  --color-viewport: #f1f2f4;
+  --color-viewport-edge: #e3e5e9;
+
+  /* Status colours (Oxbot Duck): never red, which is reserved for the active item and primary action */
+  --color-success: #15803d;
+  --color-success-soft: #ecfdf3;
+  --color-warning: #b45309;
+  --color-warning-soft: #fffbeb;
+  --color-warning-border: #fcd9a0;
+  --color-info: #1d4ed8;
+  --color-info-soft: #eff6ff;
+  --color-neutral-soft: #f3f4f6;
+
+  /* Subtitles and video overlays */
+  --color-caption-bg: rgba(17, 24, 39, 0.82);
+  --color-caption-text: #ffffff;
+
+  /* Typography — oxbot.cn --font-body / --font-display, with the bundled variable fonts first */
+  --font-body: 'Inter Variable', Inter, 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', 'Inter Variable', Inter, 'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Shape — oxbot.cn uses 16/24 px cards and pill buttons; the tool UI also needs a small radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 6px 20px rgba(0, 0, 0, 0.05);
+  --shadow-float: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  --header-height: 56px;
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}

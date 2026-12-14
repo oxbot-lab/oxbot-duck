@@ -1,0 +1,16 @@
+Oxbot Duck factory sound bank v1
+
+009–095: Pollen Robotics. Distributed under the Apache License 2.0 (LICENSE.txt).
+Sources: microduck-emotions (b9b49d9) and the Microduck procedural sound bank.
+https://huggingface.co/datasets/pollen-robotics/microduck-emotions
+https://github.com/pollen-robotics/microduck/tree/main/sounds
+Modifications include WAV-to-MP3 conversion, assembly of wheee segments,
+and track numbering for the YX9100 player.
+
+001–008: Mandarin system messages with Oxbot Duck scripts and AI-generated
+speech (Doubao Speech 2.0). The Apache license for tracks 009–095 does not
+cover these recordings. No separate reuse license is granted for these clips.
+Service terms: https://docs.volcengine.com/docs/doubao-voice/generative-model-service-specific-terms?lang=zh
+
+Per-track origin and SHA-256: dashboard/src/modules/sound/factory-v1.json
+(in the repository).

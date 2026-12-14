@@ -1,0 +1,5 @@
+// 用 tsc -b 一起检查配置器、教程和 Node 代码。
+{
+  "files": [],
+  "references": [{ "path": "./tsconfig.app.json" }, { "path": "./tsconfig.node.json" }, { "path": "./assembly-tutorial" }]
+}

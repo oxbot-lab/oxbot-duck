@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oxduck-radxa"
+version = "1.0.0"
+description = "Optional DIY RK3566 (Radxa ZERO 3W) companion SDK, driver toolkit, and AIO45 bridge for Duck V1"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+serial = ["pyserial>=3.5"]
+tof = ["smbus2>=0.4.3", "vl53l5cx-ctypes>=0.0.3"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+oxduck-radxa = "oxduck_radxa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

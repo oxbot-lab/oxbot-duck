@@ -1,0 +1,28 @@
+# Python packaging & caches
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+.python-version
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+
+# Training runs, logs & exported checkpoints
+wandb/
+logs/
+outputs/
+logdir/
+artifacts/
+agents/
+beyondmimic_motions/
+data/
+nohup.out
+*.pch
+*.pt
+*.onnx
+*.npz

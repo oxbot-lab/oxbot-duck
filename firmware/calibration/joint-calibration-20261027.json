@@ -1,0 +1,235 @@
+{
+  "robot": "XGO-Duck, second build (AIO45 flat inside the body)",
+  "calibrated_at": "2026-10-27T11:02:46.291710+08:00",
+  "transport": "Mac USB -> AIO45 (v5-bridge-aio45)",
+  "position_register": "addr 56, 2 bytes little-endian, bit15 = sign (sign-magnitude); values can exceed 4095 or go negative",
+  "zero_source": "Reference zero-pose measurements on an AIO45 build. See each joint for its measured zero, direction and limits.",
+  "ranges": "this duck's measured hard stops less 5 deg where measured (legs except hip pitch); elsewhere the first duck's range relative to its zero, moved to this duck's zero (hip pitch, head)",
+  "joints": {
+    "10": {
+      "joint": "left_hip_yaw",
+      "zero_raw": 1721,
+      "direction_sign": -1,
+      "range_raw": [
+        619,
+        3026
+      ],
+      "range_deg": [
+        -114.7,
+        96.9
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "11": {
+      "joint": "left_hip_roll",
+      "zero_raw": 1850,
+      "direction_sign": -1,
+      "range_raw": [
+        1601,
+        2022
+      ],
+      "range_deg": [
+        -15.1,
+        21.9
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "12": {
+      "joint": "left_hip_pitch",
+      "zero_raw": 1828,
+      "direction_sign": -1,
+      "range_raw": [
+        1653,
+        4513
+      ],
+      "range_deg": [
+        -199.3,
+        15.4
+      ],
+      "range_source": "first duck relative",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "13": {
+      "joint": "left_knee",
+      "zero_raw": 2124,
+      "direction_sign": -1,
+      "range_raw": [
+        1463,
+        3572
+      ],
+      "range_deg": [
+        -127.3,
+        58.1
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "14": {
+      "joint": "left_ankle",
+      "zero_raw": 2700,
+      "direction_sign": -1,
+      "range_raw": [
+        1824,
+        3500
+      ],
+      "range_deg": [
+        -70.3,
+        77.0
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "20": {
+      "joint": "right_hip_yaw",
+      "zero_raw": 2214,
+      "direction_sign": -1,
+      "range_raw": [
+        1208,
+        3405
+      ],
+      "range_deg": [
+        -104.7,
+        88.4
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "21": {
+      "joint": "right_hip_roll",
+      "zero_raw": 3620,
+      "direction_sign": -1,
+      "range_raw": [
+        3452,
+        3905
+      ],
+      "range_deg": [
+        -25.1,
+        14.8
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "22": {
+      "joint": "right_hip_pitch",
+      "zero_raw": 4040,
+      "direction_sign": -1,
+      "range_raw": [
+        1696,
+        4783
+      ],
+      "range_deg": [
+        -4.8,
+        206.1
+      ],
+      "range_source": "first duck relative",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "23": {
+      "joint": "right_knee",
+      "zero_raw": 2282,
+      "direction_sign": -1,
+      "range_raw": [
+        836,
+        2998
+      ],
+      "range_deg": [
+        -62.9,
+        127.1
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "24": {
+      "joint": "right_ankle",
+      "zero_raw": 1328,
+      "direction_sign": -1,
+      "range_raw": [
+        493,
+        2138
+      ],
+      "range_deg": [
+        -71.2,
+        73.4
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "30": {
+      "joint": "neck_pitch",
+      "zero_raw": 1319,
+      "direction_sign": -1,
+      "range_raw": [
+        750,
+        3094
+      ],
+      "range_deg": [
+        -156.0,
+        50.0
+      ],
+      "range_source": "first duck relative",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "31": {
+      "joint": "head_pitch",
+      "zero_raw": 1546,
+      "direction_sign": -1,
+      "range_raw": [
+        425,
+        2347
+      ],
+      "range_deg": [
+        -70.4,
+        98.5
+      ],
+      "range_source": "first duck relative",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "32": {
+      "joint": "head_yaw",
+      "zero_raw": 2065,
+      "direction_sign": -1,
+      "range_raw": [
+        773,
+        3109
+      ],
+      "range_deg": [
+        -91.8,
+        113.6
+      ],
+      "range_source": "first duck relative",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "33": {
+      "joint": "head_roll",
+      "zero_raw": 2164,
+      "direction_sign": -1,
+      "range_raw": [
+        2005,
+        2207
+      ],
+      "range_deg": [
+        -3.8,
+        14.0
+      ],
+      "range_source": "first duck relative",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "34": {
+      "joint": "mouth",
+      "zero_raw": 995,
+      "direction_sign": -1,
+      "range_raw": [
+        543,
+        1035
+      ],
+      "range_deg": [
+        -3.5,
+        39.7
+      ],
+      "range_source": "first duck relative",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    }
+  }
+}

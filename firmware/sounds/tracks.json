@@ -1,0 +1,524 @@
+[
+ {
+  "track": 1,
+  "name": "angry_a",
+  "seconds": 2.35,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/angry_a.wav"
+ },
+ {
+  "track": 2,
+  "name": "angry_b",
+  "seconds": 2.25,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/angry_b.wav"
+ },
+ {
+  "track": 3,
+  "name": "curious",
+  "seconds": 1.42,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/curious.wav"
+ },
+ {
+  "track": 4,
+  "name": "defiant",
+  "seconds": 1.4,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/defiant.wav"
+ },
+ {
+  "track": 5,
+  "name": "devastated",
+  "seconds": 6.6,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/devastated.wav"
+ },
+ {
+  "track": 6,
+  "name": "excited",
+  "seconds": 2.84,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/excited.wav"
+ },
+ {
+  "track": 7,
+  "name": "impatient",
+  "seconds": 2.3,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/impatient.wav"
+ },
+ {
+  "track": 8,
+  "name": "laugh",
+  "seconds": 2.42,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/laugh.wav"
+ },
+ {
+  "track": 9,
+  "name": "mmh",
+  "seconds": 1.0,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/mmh.wav"
+ },
+ {
+  "track": 10,
+  "name": "mock",
+  "seconds": 2.06,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/mock.wav"
+ },
+ {
+  "track": 11,
+  "name": "no_a",
+  "seconds": 1.47,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/no_a.wav"
+ },
+ {
+  "track": 12,
+  "name": "no_b",
+  "seconds": 1.51,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/no_b.wav"
+ },
+ {
+  "track": 13,
+  "name": "no_c",
+  "seconds": 1.6,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/no_c.wav"
+ },
+ {
+  "track": 14,
+  "name": "play_dead",
+  "seconds": 6.9,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/play_dead.wav"
+ },
+ {
+  "track": 15,
+  "name": "sad",
+  "seconds": 3.04,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/sad.wav"
+ },
+ {
+  "track": 16,
+  "name": "yes",
+  "seconds": 0.8,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/yes.wav"
+ },
+ {
+  "track": 17,
+  "name": "yes_fast",
+  "seconds": 0.68,
+  "source": "pollen-robotics/microduck-emotions@b9b49d9 emotions/yes_fast.wav"
+ },
+ {
+  "track": 18,
+  "name": "greet_a",
+  "seconds": 0.85,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_a.wav"
+ },
+ {
+  "track": 19,
+  "name": "greet_b",
+  "seconds": 0.31,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_b.wav"
+ },
+ {
+  "track": 20,
+  "name": "greet_c",
+  "seconds": 0.77,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_c.wav"
+ },
+ {
+  "track": 21,
+  "name": "greet_d",
+  "seconds": 0.52,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_d.wav"
+ },
+ {
+  "track": 22,
+  "name": "greet_e",
+  "seconds": 0.77,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_e.wav"
+ },
+ {
+  "track": 23,
+  "name": "greet_f",
+  "seconds": 0.5,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_f.wav"
+ },
+ {
+  "track": 24,
+  "name": "greet_g",
+  "seconds": 0.42,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_g.wav"
+ },
+ {
+  "track": 25,
+  "name": "greet_h",
+  "seconds": 0.49,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_h.wav"
+ },
+ {
+  "track": 26,
+  "name": "greet_i",
+  "seconds": 0.48,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_i.wav"
+ },
+ {
+  "track": 27,
+  "name": "greet_j",
+  "seconds": 0.32,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_j.wav"
+ },
+ {
+  "track": 28,
+  "name": "greet_k",
+  "seconds": 0.36,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_k.wav"
+ },
+ {
+  "track": 29,
+  "name": "greet_l",
+  "seconds": 0.49,
+  "source": "microduck official sounds render 2026-09-28 bank/greet/greet_l.wav"
+ },
+ {
+  "track": 30,
+  "name": "inquire_a",
+  "seconds": 0.58,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_a.wav"
+ },
+ {
+  "track": 31,
+  "name": "inquire_b",
+  "seconds": 0.4,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_b.wav"
+ },
+ {
+  "track": 32,
+  "name": "inquire_c",
+  "seconds": 0.51,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_c.wav"
+ },
+ {
+  "track": 33,
+  "name": "inquire_d",
+  "seconds": 0.55,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_d.wav"
+ },
+ {
+  "track": 34,
+  "name": "inquire_e",
+  "seconds": 0.5,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_e.wav"
+ },
+ {
+  "track": 35,
+  "name": "inquire_f",
+  "seconds": 0.49,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_f.wav"
+ },
+ {
+  "track": 36,
+  "name": "inquire_g",
+  "seconds": 0.47,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_g.wav"
+ },
+ {
+  "track": 37,
+  "name": "inquire_h",
+  "seconds": 0.53,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_h.wav"
+ },
+ {
+  "track": 38,
+  "name": "inquire_i",
+  "seconds": 0.6,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_i.wav"
+ },
+ {
+  "track": 39,
+  "name": "inquire_j",
+  "seconds": 0.51,
+  "source": "microduck official sounds render 2026-09-28 bank/inquire/inquire_j.wav"
+ },
+ {
+  "track": 40,
+  "name": "alarm_a",
+  "seconds": 0.22,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_a.wav"
+ },
+ {
+  "track": 41,
+  "name": "alarm_b",
+  "seconds": 0.23,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_b.wav"
+ },
+ {
+  "track": 42,
+  "name": "alarm_c",
+  "seconds": 0.25,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_c.wav"
+ },
+ {
+  "track": 43,
+  "name": "alarm_d",
+  "seconds": 0.21,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_d.wav"
+ },
+ {
+  "track": 44,
+  "name": "alarm_e",
+  "seconds": 0.29,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_e.wav"
+ },
+ {
+  "track": 45,
+  "name": "alarm_f",
+  "seconds": 0.23,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_f.wav"
+ },
+ {
+  "track": 46,
+  "name": "alarm_g",
+  "seconds": 0.24,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_g.wav"
+ },
+ {
+  "track": 47,
+  "name": "alarm_h",
+  "seconds": 0.28,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_h.wav"
+ },
+ {
+  "track": 48,
+  "name": "alarm_i",
+  "seconds": 0.22,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_i.wav"
+ },
+ {
+  "track": 49,
+  "name": "alarm_j",
+  "seconds": 0.2,
+  "source": "microduck official sounds render 2026-09-28 bank/alarm/alarm_j.wav"
+ },
+ {
+  "track": 50,
+  "name": "peck_a",
+  "seconds": 0.16,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_a.wav"
+ },
+ {
+  "track": 51,
+  "name": "peck_b",
+  "seconds": 0.22,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_b.wav"
+ },
+ {
+  "track": 52,
+  "name": "peck_c",
+  "seconds": 0.18,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_c.wav"
+ },
+ {
+  "track": 53,
+  "name": "peck_d",
+  "seconds": 0.2,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_d.wav"
+ },
+ {
+  "track": 54,
+  "name": "peck_e",
+  "seconds": 0.26,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_e.wav"
+ },
+ {
+  "track": 55,
+  "name": "peck_f",
+  "seconds": 0.22,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_f.wav"
+ },
+ {
+  "track": 56,
+  "name": "peck_g",
+  "seconds": 0.21,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_g.wav"
+ },
+ {
+  "track": 57,
+  "name": "peck_h",
+  "seconds": 0.22,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_h.wav"
+ },
+ {
+  "track": 58,
+  "name": "peck_i",
+  "seconds": 0.24,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_i.wav"
+ },
+ {
+  "track": 59,
+  "name": "peck_j",
+  "seconds": 0.22,
+  "source": "microduck official sounds render 2026-09-28 bank/peck/peck_j.wav"
+ },
+ {
+  "track": 60,
+  "name": "chirp_a",
+  "seconds": 0.1,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_a.wav"
+ },
+ {
+  "track": 61,
+  "name": "chirp_b",
+  "seconds": 0.1,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_b.wav"
+ },
+ {
+  "track": 62,
+  "name": "chirp_c",
+  "seconds": 0.22,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_c.wav"
+ },
+ {
+  "track": 63,
+  "name": "chirp_d",
+  "seconds": 0.25,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_d.wav"
+ },
+ {
+  "track": 64,
+  "name": "chirp_e",
+  "seconds": 0.14,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_e.wav"
+ },
+ {
+  "track": 65,
+  "name": "chirp_f",
+  "seconds": 0.12,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_f.wav"
+ },
+ {
+  "track": 66,
+  "name": "chirp_g",
+  "seconds": 0.31,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_g.wav"
+ },
+ {
+  "track": 67,
+  "name": "chirp_h",
+  "seconds": 0.26,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_h.wav"
+ },
+ {
+  "track": 68,
+  "name": "chirp_i",
+  "seconds": 0.16,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_i.wav"
+ },
+ {
+  "track": 69,
+  "name": "chirp_j",
+  "seconds": 0.13,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_j.wav"
+ },
+ {
+  "track": 70,
+  "name": "chirp_k",
+  "seconds": 0.28,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_k.wav"
+ },
+ {
+  "track": 71,
+  "name": "chirp_l",
+  "seconds": 0.21,
+  "source": "microduck official sounds render 2026-09-28 bank/chirp/chirp_l.wav"
+ },
+ {
+  "track": 72,
+  "name": "coo_a",
+  "seconds": 1.23,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_a.wav"
+ },
+ {
+  "track": 73,
+  "name": "coo_b",
+  "seconds": 0.92,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_b.wav"
+ },
+ {
+  "track": 74,
+  "name": "coo_c",
+  "seconds": 0.94,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_c.wav"
+ },
+ {
+  "track": 75,
+  "name": "coo_d",
+  "seconds": 0.93,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_d.wav"
+ },
+ {
+  "track": 76,
+  "name": "coo_e",
+  "seconds": 0.86,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_e.wav"
+ },
+ {
+  "track": 77,
+  "name": "coo_f",
+  "seconds": 0.94,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_f.wav"
+ },
+ {
+  "track": 78,
+  "name": "coo_g",
+  "seconds": 1.18,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_g.wav"
+ },
+ {
+  "track": 79,
+  "name": "coo_h",
+  "seconds": 0.92,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_h.wav"
+ },
+ {
+  "track": 80,
+  "name": "coo_i",
+  "seconds": 1.22,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_i.wav"
+ },
+ {
+  "track": 81,
+  "name": "coo_j",
+  "seconds": 0.94,
+  "source": "microduck official sounds render 2026-09-28 bank/coo/coo_j.wav"
+ },
+ {
+  "track": 82,
+  "name": "wheee_a",
+  "seconds": 4.88,
+  "source": "microduck official sounds render 2026-09-28 bank/wheee/wheee_{start,loop,loop,end}_a.wav"
+ },
+ {
+  "track": 83,
+  "name": "wheee_b",
+  "seconds": 4.79,
+  "source": "microduck official sounds render 2026-09-28 bank/wheee/wheee_{start,loop,loop,end}_b.wav"
+ },
+ {
+  "track": 84,
+  "name": "wheee_c",
+  "seconds": 4.96,
+  "source": "microduck official sounds render 2026-09-28 bank/wheee/wheee_{start,loop,loop,end}_c.wav"
+ },
+ {
+  "track": 85,
+  "name": "wheee_d",
+  "seconds": 4.83,
+  "source": "microduck official sounds render 2026-09-28 bank/wheee/wheee_{start,loop,loop,end}_d.wav"
+ },
+ {
+  "track": 86,
+  "name": "wheee_e",
+  "seconds": 4.87,
+  "source": "microduck official sounds render 2026-09-28 bank/wheee/wheee_{start,loop,loop,end}_e.wav"
+ },
+ {
+  "track": 87,
+  "name": "wheee_f",
+  "seconds": 5.35,
+  "source": "microduck official sounds render 2026-09-28 bank/wheee/wheee_{start,loop,loop,end}_f.wav"
+ }
+]

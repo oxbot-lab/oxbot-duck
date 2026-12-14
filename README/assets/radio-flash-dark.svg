@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="296" viewBox="0 0 1000 296">
+  <rect x="2" y="2" width="996" height="292" rx="22" fill="#0E1116" stroke="#262C38" stroke-width="1.5"/>
+  <rect x="28" y="22" width="6" height="18" rx="3" fill="#FF4D5B"/>
+  <text x="44" y="36" fill="#9CA0B3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="12" font-weight="600" letter-spacing="0.8">RADIO &amp; FLASH MAP  ·  ELRS CRSF CHANNELS &amp; 8 MB W25Q64 EXTERNAL STORAGE</text>
+
+  <!-- Left: ELRS Radio Controls -->
+  <rect x="28" y="56" width="472" height="218" rx="18" fill="#171B23" stroke="#282F3D" stroke-width="1.2"/>
+  <text x="48" y="82" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15" font-weight="700">ELRS 遥控器通道速查 · Radio Channels</text>
+
+  <!-- Left Stick / Switches card -->
+  <rect x="46" y="98" width="210" height="158" rx="12" fill="#232736" stroke="#383E54" stroke-width="1"/>
+  <text x="60" y="120" fill="#FF4D5B" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" font-weight="700">主控开关与左摇杆</text>
+  <text x="60" y="144" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600">· CH5：上力 / 站起总开关</text>
+  <text x="60" y="163" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11">  (开机/停下后须先拨关且回中)</text>
+  <text x="60" y="186" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· CH4：原地转向 wz (CH3 空)</text>
+  <text x="60" y="210" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.5">· CH6：坐站 Sit (按住保持)</text>
+  <text x="60" y="232" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.5">· CH7：啄地 Pick (相位张嘴)</text>
+
+  <!-- Right Stick / Switches card -->
+  <rect x="272" y="98" width="210" height="158" rx="12" fill="#232736" stroke="#383E54" stroke-width="1"/>
+  <text x="286" y="120" fill="#FF8842" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12.5" font-weight="700">移动摇杆与动作通道</text>
+  <text x="286" y="144" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· CH2：前后 vx (+0.20/−0.18)</text>
+  <text x="286" y="166" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· CH1：左右横移 vy (20% 死区)</text>
+  <text x="286" y="188" fill="#ECEDF3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="12">· CH8：走路时张嘴开关</text>
+  <text x="286" y="210" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.5">· CH9 害羞 · CH10 前滚翻</text>
+  <text x="286" y="232" fill="#9CA0B3" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.5">· CH11 兴奋 (CH9–16 自由绑)</text>
+
+  <!-- Right: W25Q64 8 MB External Flash Layout -->
+  <rect x="520" y="56" width="452" height="218" rx="18" fill="#0D0E14" stroke="#E51D2D" stroke-width="1.5"/>
+  <text x="540" y="82" fill="#F5F6FA" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="15" font-weight="700">片外 8 MB Flash 分区 · W25Q64 Layout</text>
+
+  <rect x="540" y="98" width="412" height="46" rx="10" fill="#E51D2D"/>
+  <text x="556" y="118" fill="#FFFFFF" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11.5" font-weight="700">SLOT 0  (512 KB · 0x000000)</text>
+  <text x="556" y="135" fill="#FFE4E6" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.5">主步态模型 Walk Gait — 开机自检后常驻 448 KB SRAM</text>
+
+  <rect x="540" y="152" width="412" height="52" rx="10" fill="#171923" stroke="#F26B1D" stroke-width="1.2"/>
+  <text x="556" y="172" fill="#FFB084" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11.5" font-weight="700">SLOTS 1–14  (14 × 512 KB)</text>
+  <text x="556" y="191" fill="#9EA3B8" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.5">14 个动作槽 — 触发时约 75 ms 读入 SRAM (含倾角 &gt;55° 自动起身槽)</text>
+
+  <rect x="540" y="212" width="412" height="46" rx="10" fill="#171923" stroke="#2C3042" stroke-width="1"/>
+  <text x="556" y="231" fill="#8CE3B9" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11" font-weight="700">TAIL 3 × 4 KB SECTORS  (0x7FD000–0x7FFFFF)</text>
+  <text x="556" y="248" fill="#9EA3B8" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif' font-size="11.2">磨损均衡存储：动作开关与配音 (DOAC) · 标定 (DOCL) · 外设与音量设置</text>
+</svg>

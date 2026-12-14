@@ -1,0 +1,51 @@
+.tutorial-access {
+  display: flex;
+  overflow: auto;
+  padding: clamp(16px, 4vw, 48px);
+}
+
+.access-panel {
+  width: min(100%, 540px);
+  margin: auto;
+  padding: clamp(20px, 5vw, 40px);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.access-panel h1 {
+  color: var(--color-text-strong);
+  font: 700 clamp(21px, 4vw, 28px) / 1.35 var(--font-display);
+}
+
+.access-intro { margin-top: 10px; color: var(--color-text-secondary); }
+.access-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 20px; }
+.access-copy input { width: 100%; padding: 8px; font: inherit; font-size: 16px; border: 1px solid var(--color-border-strong); border-radius: var(--radius-sm); }
+.access-methods { display: grid; gap: 10px; margin-top: 24px; }
+.access-method {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 14px;
+  text-align: left;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+}
+
+.access-method:hover:enabled, .access-method:focus-visible { border-color: var(--color-accent); }
+.access-method:disabled { cursor: default; color: var(--color-text-muted); }
+.access-method > svg { color: var(--color-text-muted); }
+.access-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  color: var(--color-accent);
+  background: var(--color-accent-soft);
+  border-radius: var(--radius-sm);
+}
+.access-method:disabled .access-icon { color: var(--color-text-muted); background: var(--color-neutral-soft); }
+.access-hint { display: block; margin-top: 2px; color: var(--color-text-secondary); font-size: 13px; }
+.access-panel .banner { margin-top: 14px; }

@@ -1,0 +1,35 @@
+<mujocoinclude>
+  <asset>
+    <mesh name="print_01" file="visual/print_01.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_02" file="visual/print_02.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_03" file="visual/print_03.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_04" file="visual/print_04.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_05" file="visual/print_05.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_06" file="visual/print_06.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_07" file="visual/print_07.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_08" file="visual/print_08.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_09" file="visual/print_09.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_10" file="visual/print_10.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_11" file="visual/print_11.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_12" file="visual/print_12.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_13" file="visual/print_13.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_14" file="visual/print_14.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_15" file="visual/print_15.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_16" file="visual/print_16.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_17" file="visual/print_17.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_18" file="visual/print_18.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_20" file="visual/print_20.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_22" file="visual/print_22.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_24" file="visual/print_24.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_28" file="visual/print_28.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_29" file="visual/print_29.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_30" file="visual/print_30.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_31" file="visual/print_31.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_32" file="visual/print_32.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_33" file="visual/print_33.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_34" file="visual/print_34.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_36" file="visual/print_36.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_37" file="visual/print_37.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+    <mesh name="print_38" file="visual/print_38.stl" scale="0.001 0.001 0.001" maxhullvert="32" />
+  </asset>
+</mujocoinclude>

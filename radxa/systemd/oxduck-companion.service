@@ -1,0 +1,15 @@
+[Unit]
+Description=Oxbot Duck RK3566 unified LAN/BLE Dashboard gateway, sensors & audio bridge
+After=network.target bluetooth.service sound.target local-fs.target
+Wants=bluetooth.service
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/local/bin/oxduck-radxa gateway --port /dev/ttyS4 --baud 1500000 --http-port 8080
+TimeoutStopSec=4
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

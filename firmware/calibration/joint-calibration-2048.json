@@ -1,0 +1,235 @@
+{
+  "robot": "oxduck (any duck whose servo offsets put the model zero pose at 2048)",
+  "calibrated_at": "2026-11-24T22:00:00+08:00",
+  "transport": "Mac USB -> AIO45",
+  "position_register": "addr 56, 2 bytes little-endian, bit15 = sign (sign-magnitude); values can exceed 4095 or go negative",
+  "zero_source": "Servo position offsets at registers 31–32 are set so the model zero pose reads 2048 on all 15 servos.",
+  "ranges": "Reference travel windows around zero 2048. The per-joint fields describe measured limits, wiring constraints and margins.",
+  "joints": {
+    "20": {
+      "joint": "left_hip_yaw",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        683,
+        2833
+      ],
+      "range_deg": [
+        -69.0,
+        120.0
+      ],
+      "range_source": "mirrored with the other hip yaw, -120..+69 deg on 10 and -69..+120 on 20: the larger of the pair on each side (10 -118.2 / 20 +113.2, 10 +65.5 / 20 -67.5, second of two runs), rounded up to whole degrees, then 1 deg more; both stay within one turn",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "21": {
+      "joint": "left_hip_roll",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        1775,
+        2355
+      ],
+      "range_deg": [
+        -27.0,
+        24.0
+      ],
+      "range_source": "Mirrored travel limits of 27 and 24 degrees. (measured -24.2..+22.7)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "22": {
+      "joint": "left_hip_pitch",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        569,
+        4095
+      ],
+      "range_deg": [
+        -180.0,
+        130.0
+      ],
+      "range_source": "short side 130 deg, the over-range (long) side 180 deg; hip pitch has no hard stop, its wires allow about 130-140 deg one way and about 390 deg the other, so the window is capped at one turn. Special pair: see the walker bring-back step",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "23": {
+      "joint": "left_knee",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        1013,
+        3436
+      ],
+      "range_deg": [
+        -122.0,
+        91.0
+      ],
+      "range_source": "long side 118 -> 122 deg; short side 91 deg from 2026-11-24 (measured -119.5..+91.2)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "24": {
+      "joint": "left_ankle",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        1161,
+        2935
+      ],
+      "range_deg": [
+        -78.0,
+        78.0
+      ],
+      "range_source": "+-78 deg (was +-77 earlier that day; measured -76.3..+78.6; -77.2..+77.3 on 2026-11-23)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "10": {
+      "joint": "right_hip_yaw",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        1263,
+        3413
+      ],
+      "range_deg": [
+        -120.0,
+        69.0
+      ],
+      "range_source": "mirrored with the other hip yaw, -120..+69 deg on 10 and -69..+120 on 20: the larger of the pair on each side (10 -118.2 / 20 +113.2, 10 +65.5 / 20 -67.5, second of two runs), rounded up to whole degrees, then 1 deg more; both stay within one turn",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "11": {
+      "joint": "right_hip_roll",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        1741,
+        2321
+      ],
+      "range_deg": [
+        -24.0,
+        27.0
+      ],
+      "range_source": "Mirrored travel limits of 27 and 24 degrees. (measured -22.8..+25.1)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "12": {
+      "joint": "right_hip_pitch",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        0,
+        3527
+      ],
+      "range_deg": [
+        -130.0,
+        180.0
+      ],
+      "range_source": "short side 130 deg, the over-range (long) side 180 deg; hip pitch has no hard stop, its wires allow about 130-175 deg one way and about 390 deg the other, so the window is capped at one turn. Special pair: see the walker bring-back step",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "13": {
+      "joint": "right_knee",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        660,
+        3083
+      ],
+      "range_deg": [
+        -91.0,
+        122.0
+      ],
+      "range_source": "long side 118 -> 122 deg; short side 91 deg from 2026-11-24 (measured -91.8..+118.8)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "14": {
+      "joint": "right_ankle",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        1161,
+        2935
+      ],
+      "range_deg": [
+        -78.0,
+        78.0
+      ],
+      "range_source": "+-78 deg (was +-77 earlier that day; measured -78.4..+77.5)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "30": {
+      "joint": "neck_pitch",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        1320,
+        3902
+      ],
+      "range_deg": [
+        -163.0,
+        64.0
+      ],
+      "range_source": "measured ends rounded up to whole degrees, then 1 deg more (measured -161.8..+62.2)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "31": {
+      "joint": "head_pitch",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        922,
+        3197
+      ],
+      "range_deg": [
+        -101.0,
+        99.0
+      ],
+      "range_source": "measured ends rounded up to whole degrees, then 1 deg more (measured -99.1..+97.7)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "32": {
+      "joint": "head_yaw",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        0,
+        3220
+      ],
+      "range_deg": [
+        -103.0,
+        180.0
+      ],
+      "range_source": "-103..+180 deg (raw 0 is +180.0 deg, the edge of 0..4095). Head yaw turns more than once round on its wire like the hip pitches (measured -194.5..+348.4 with the head cable pulled out at the end): marked and brought back like 12/22, but never stops the duck (walker.h)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "33": {
+      "joint": "head_roll",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        1661,
+        2367
+      ],
+      "range_deg": [
+        -28.0,
+        34.0
+      ],
+      "range_source": "-28..+34 deg, measured ends rounded up to whole degrees, then 1 deg more (measured -26.0..+32.5 with head yaw not tracked); coupled with 32 (head yaw), not yet handled",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    },
+    "34": {
+      "joint": "mouth",
+      "zero_raw": 2048,
+      "direction_sign": -1,
+      "range_raw": [
+        1661,
+        2071
+      ],
+      "range_deg": [
+        -2.0,
+        34.0
+      ],
+      "range_source": "measured ends rounded up to whole degrees, then 1 deg more (measured -0.9..+32.8)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095"
+    }
+  }
+}

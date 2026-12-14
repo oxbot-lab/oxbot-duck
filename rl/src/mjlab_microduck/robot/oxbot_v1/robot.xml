@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="oxbot_v1_primitive">
+  <compiler angle="radian" autolimits="true" />
+  <default>
+    <default class="microduck">
+      <joint frictionloss="0.1" armature="0.005" />
+      <position kp="50" dampratio="1" />
+      <default class="visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="collision">
+        <geom group="3" />
+      </default>
+    </default>
+  </default>
+  <default>
+    <default class="perfect_actuator">
+      <geom contype="0" conaffinity="0" />
+      <joint damping="0.15" frictionloss="0.1" armature="0.001" />
+      <position kp="10.0" kv="0.1" forcerange="-20.0 20.0" />
+    </default>
+    <default class="chosen_actuator_old">
+      <geom contype="0" conaffinity="0" />
+      <joint damping="0.048" frictionloss="0.006" armature="0.002" />
+      <position kp="0.52" kv="0.0" forcerange="-0.91 0.91" ctrlrange="-10.0 10.0" />
+    </default>
+    <default class="chosen_actuator_new">
+      <geom contype="0" conaffinity="0" />
+      <joint damping="0.041" frictionloss="0.032" armature="0.002" />
+      <position kp="0.386" kv="0.0" forcerange="-0.67 0.67" ctrlrange="-10.0 10.0" />
+    </default>
+    <default class="chosen_actuator_antoine">
+      <geom contype="0" conaffinity="0" />
+      <joint damping="0.044" frictionloss="0.013" armature="0.0017" />
+      <position kp="0.43" kv="0.0" forcerange="-0.75 0.75" ctrlrange="-10.0 10.0" />
+    </default>
+    <default class="chosen_actuator">
+      <geom contype="0" conaffinity="0" />
+      <joint damping="0.053" frictionloss="0.0048" armature="0.0018" />
+      <position kp="0.55" kv="0.0" forcerange="-0.96 0.96" ctrlrange="-10.0 10.0" />
+    </default>
+    <default class="passive_wheel">
+      <geom contype="0" conaffinity="0" />
+      <joint damping="0.0" frictionloss="0.0" armature="0.0001" />
+    </default>
+    <default class="passive_joint">
+      <geom contype="0" conaffinity="0" />
+      <joint damping="0.0" frictionloss="0.0" armature="0.0001" />
+    </default>
+  </default>
+  <sensor>
+    <framequat name="orientation" objtype="site" noise="0.001" objname="imu" />
+    <gyro name="angular-velocity" site="imu" noise="0.005" />
+    <gyro name="imu_ang_vel" site="imu" />
+    <velocimeter name="imu_lin_vel" site="imu" />
+    <accelerometer name="imu_accel" site="imu" />
+    <subtreeangmom name="root_angmom" body="trunk_base" />
+  </sensor>
+  <default>
+    <default class="self_collision_only">
+      <geom group="3" contype="2" conaffinity="2" />
+    </default>
+    <equality solref="0.002 1" solimp="0.99 0.999 0.0005 0.5 2" />
+  </default>
+  <worldbody>
+    <body name="trunk_base" pos="0 0 0.12" quat="1 0 0 0" childclass="microduck">
+      <freejoint name="trunk_base_freejoint" />
+      <inertial mass="0.2316750044" pos="-0.02444249168 -5.204559789e-05 0.003970324219" fullinertia="0.0001738562944 0.0002312867235 0.0001666728943 6.605239337e-08 -4.827236275e-05 3.486743685e-07" />
+      <site group="3" name="imu" pos="-0.021 6.64098e-05 -0.0146984" quat="1 -0 -0 -0" />
+      <body name="yaw2roll" pos="0.006 0.0175 -0.005" quat="0 -0.707107 -0.707107 -0">
+        <joint axis="0 0 1" name="left_hip_yaw" type="hinge" range="-0.4363323129985824 0.5235987755982988" class="chosen_actuator" />
+        <inertial mass="0.029390392" pos="-9.019075708e-06 0.001935461201 0.01590260341" fullinertia="5.506046755e-06 4.054633078e-06 3.415512449e-06 -1.151084027e-09 3.473581903e-09 -1.80817785e-07" />
+        <body name="hip_l" pos="0 0.0165 0.0125" quat="0.707107 -0.707107 0 -0">
+          <joint axis="0 0 1" name="left_hip_roll" type="hinge" range="-0.3839724354386992 0.38397243543880577" class="chosen_actuator" />
+          <inertial mass="0.007481754643" pos="0.009114653606 1.646796306e-05 -0.005546466965" fullinertia="8.951194291e-07 1.477237044e-06 1.139566187e-06 -6.661241245e-17 4.862914934e-07 6.41240064e-17" />
+          <body name="upper_leg_left" pos="0.025 0 -0.0185" quat="0.5 -0.5 0.5 -0.5">
+            <joint axis="0 0 1" name="left_hip_pitch" type="hinge" range="-1.570796326794949 1.5707963267948442" class="chosen_actuator" />
+            <inertial mass="0.06001466608" pos="0.007708768076 0.02117416492 0.008312573688" fullinertia="2.243096263e-05 1.30575043e-05 2.570387858e-05 -6.923581522e-06 3.856314998e-07 -3.93098553e-07" />
+            <body name="leg" pos="0.022 0.0357771 -0.004" quat="0 0.707107 0.707107 0">
+              <joint axis="0 0 1" name="left_knee" type="hinge" range="-1.5707963267948983 1.5707963267948948" class="chosen_actuator" />
+              <inertial mass="0.02931146951" pos="-1.382088734e-06 0.03240691037 -0.01139061974" fullinertia="8.243328673e-06 3.652826272e-06 6.464248875e-06 2.501717703e-09 3.4959945e-09 1.473301013e-06" />
+              <body name="ankle_left" pos="-0 0.042 -0.026" quat="0 -1 -0 0">
+                <joint axis="0 0 1" name="left_ankle" type="hinge" range="-1.5707963267949063 1.5707963267948868" class="chosen_actuator" />
+                <inertial mass="0.02496418703" pos="-0.007045981811 -0.01342647544 -0.0159838709" fullinertia="4.910582474e-06 9.581536482e-06 6.942736618e-06 -2.203450142e-07 8.562081858e-09 -1.817816212e-07" />
+                <site group="3" name="left_foot" pos="-0 -0.0238146 -0.0140852" quat="0 -0 -0.707107 -0.707107" />
+                <geom name="left_foot_collision" type="box" pos="-0.00699998159 -0.004538923871 -0.01521345292" size="0.02737124916 0.02162904014 0.01769297527" rgba="0.95 0.52 0.16 1" quat="1.273161376e-17 2.501678861e-17 0.7372773368 0.6755902076" />
+              </body>
+              <geom name="left_shin_collision" type="box" pos="1.86264515e-08 0.0210178918 -0.0104000019" size="0.00999999978 0.0305000008 0.0159000019" rgba="0.66 0.77 0.82 1" />
+            </body>
+            <geom name="left_thigh_collision" type="box" pos="0.0109580928 0.0179506522 0.0116999728" size="0.0241745538 0.031046683 0.0149999725" rgba="0.66 0.77 0.82 1" />
+          </body>
+          <geom name="left_hip_roll_collision" type="box" pos="0.00551736588 1.64643861e-05 -0.0110213053" size="0.0149826347 0.00950000109 0.0170000005" rgba="0.66 0.77 0.82 1" />
+        </body>
+        <geom name="left_hip_yaw_collision" type="box" pos="0 0.000178694259 0.0172835344" size="0.0115 0.0151 0.0197000003" rgba="0.66 0.77 0.82 1" />
+      </body>
+      <body name="neck" pos="0.026 0.0145 0.0324215" quat="0 0 0.707107 -0.707107">
+        <joint axis="0 0 1" name="neck_pitch" type="hinge" range="-1.5707963267948974 1.0471975511965967" class="chosen_actuator" />
+        <inertial mass="0.04137133463" pos="-8.867216453e-12 -0.02499892247 0.01416356391" fullinertia="1.866691388e-05 3.063009298e-06 1.777340028e-05 -3.662783254e-19 9.056151242e-17 -1.039804733e-11" />
+        <body name="neck_pitch" pos="-0 -0.05 0" quat="0 1 -0 -0">
+          <joint axis="0 0 1" name="head_pitch" type="hinge" range="-1.5707963267948966 1.5707963267948966" class="chosen_actuator" />
+          <inertial mass="0.004909791616" pos="0.0003377027178 0.009394850185 -0.01446651884" fullinertia="1.093460044e-06 9.00677629e-07 5.467360645e-07 2.305686757e-08 -9.730452704e-10 -1.190182045e-09" />
+          <body name="yaw_roll_motion" pos="-0 0.0186931 -0.0145" quat="0 -0 -0.707107 -0.707107">
+            <joint axis="0 0 1" name="head_yaw" type="hinge" range="-2.9670597283903613 2.9670597283903595" class="chosen_actuator" />
+            <inertial mass="0.02621787823" pos="-0.0001669014272 -0.006112625508 0.01529505081" fullinertia="3.59754783e-06 2.938130043e-06 3.812937105e-06 4.334260481e-08 1.326008881e-08 2.399846158e-08" />
+            <body name="jaw_soft" pos="-0.0179 0 0.0145" quat="0.707107 0 -0.707107 -0">
+              <joint axis="0 0 1" name="head_roll" type="hinge" range="-0.43633231299858327 0.4363323129985815" class="chosen_actuator" />
+              <inertial mass="0.1765009955" pos="0.004906869897 0.001675613325 -0.03458715311" fullinertia="0.000366856119 0.0002911557369 0.0001693236111 8.630863235e-08 9.671943714e-06 2.784238947e-06" />
+              <site group="3" name="head_camera" pos="0.0155 -9.13778e-05 -0.0733" quat="0.707107 -0 0.707107 0" />
+              <camera name="head_camera" pos="0.0155 -9.13778e-05 -0.0733" quat="0 0 -1 0" />
+              <site group="3" name="tof" pos="0.0135 0.0224086 -0.0733" quat="0.707107 -0 0.707107 0" />
+              <site group="3" name="head_imu" pos="0.0152323 0.000111069 -0.05106" quat="1 0 -0 0" />
+              <site group="3" name="mouth_tip" pos="-0.00809334 -0 -0.0777383" quat="0.704015 -0 0.710185 0" />
+              <geom name="head_collision" type="box" pos="0.0141527457 0.000168027356 -0.0308056418" size="0.0321227582 0.0526037868 0.0698946025" rgba="0.66 0.77 0.82 1" />
+            </body>
+            <geom name="head_yaw_collision" type="box" pos="4.90006059e-05 -0.00749999611 0.0144999937" size="0.017949 0.0175000061 0.0144999999" rgba="0.66 0.77 0.82 1" />
+          </body>
+          <geom name="head_pitch_collision" type="box" pos="0.000789249316 0.00405973941 -0.0145000007" size="0.00978725031 0.0146342386 0.0175000008" rgba="0.66 0.77 0.82 1" />
+        </body>
+        <geom name="neck_collision" type="box" pos="0 -0.0249999943 0.0144999997" size="0.00999999978 0.0344999996 0.0144999995" rgba="0.66 0.77 0.82 1" />
+      </body>
+      <body name="bearing_roll" pos="0.006 -0.0175 -0.005" quat="0 -0.707107 -0.707107 0">
+        <joint axis="0 0 1" name="right_hip_yaw" type="hinge" range="-0.523598775598297 0.43633231299858416" class="chosen_actuator" />
+        <inertial mass="0.029390392" pos="-9.019075708e-06 0.001935461201 0.01590260341" fullinertia="5.506046755e-06 4.054633078e-06 3.415512449e-06 -1.151084027e-09 3.473581903e-09 -1.80817785e-07" />
+        <body name="hip_l_2" pos="-0 0.0165 0.0125" quat="0 0 0.707107 0.707107">
+          <joint axis="0 0 1" name="right_hip_roll" type="hinge" range="-0.3839724354387507 0.38397243543875426" class="chosen_actuator" />
+          <inertial mass="0.007481754643" pos="0.009114653606 -1.646796232e-05 -0.005546466965" fullinertia="8.951194291e-07 1.477237044e-06 1.139566187e-06 -6.660636886e-17 4.862914934e-07 6.412428063e-17" />
+          <body name="upper_leg_right" pos="0.025 0 -0.0185" quat="0.5 -0.5 0.5 -0.5">
+            <joint axis="0 0 1" name="right_hip_pitch" type="hinge" range="-1.57079632679494 1.570796326794853" class="chosen_actuator" />
+            <inertial mass="0.06001466608" pos="-0.007717700942 0.02118309779 0.008312573688" fullinertia="2.244661522e-05 1.304921646e-05 2.571124333e-05 6.919907786e-06 -3.826271717e-07 -3.961028811e-07" />
+            <body name="leg_2" pos="-0.022 0.0357771 -0.004" quat="0 1 -0 -0">
+              <joint axis="0 0 1" name="right_knee" type="hinge" range="-1.5707963267949339 1.5707963267948593" class="chosen_actuator" />
+              <inertial mass="0.02931146951" pos="-0.03240691037 1.967195808e-05 -0.01139061974" fullinertia="3.652814965e-06 8.243328673e-06 6.464237567e-06 -1.907615567e-09 -1.473301013e-06 -4.732894824e-09" />
+              <body name="ankle_right" pos="-0.042 0 -0.026" quat="0 -0.707107 -0.707107 0">
+                <joint axis="0 0 1" name="right_ankle" type="hinge" range="-1.5707963267949028 1.5707963267948903" class="chosen_actuator" />
+                <inertial mass="0.0249642441" pos="0.007045902645 -0.01342646131 -0.01598383521" fullinertia="4.910599505e-06 9.581567607e-06 6.942755175e-06 2.20341983e-07 -8.561247616e-09 -1.817869792e-07" />
+                <site group="3" name="right_foot" pos="0 -0.0238146 -0.0140852" quat="0.707107 -0.707107 -0 0" />
+                <geom name="right_foot_collision" type="box" pos="0.00699998159 -0.004537382682 -0.01519475078" size="0.02737124916 0.02164798609 0.01769277959" rgba="0.95 0.52 0.16 1" quat="0.6755902076 -0.7372773368 1.10200394e-17 -1.175094104e-18" />
+              </body>
+              <geom name="right_shin_collision" type="box" pos="-0.0210178918 -1.86264515e-08 -0.0104000019" size="0.0305000008 0.00999999978 0.0159000019" rgba="0.66 0.77 0.82 1" />
+            </body>
+            <geom name="right_thigh_collision" type="box" pos="-0.0109569118 0.0179438894 0.0120000012" size="0.0241733729 0.0310536097 0.0153000009" rgba="0.66 0.77 0.82 1" />
+          </body>
+          <geom name="right_hip_roll_collision" type="box" pos="0.00551736588 -1.64643861e-05 -0.0110213053" size="0.0149826347 0.00950000109 0.0170000005" rgba="0.66 0.77 0.82 1" />
+        </body>
+        <geom name="right_hip_yaw_collision" type="box" pos="0 0.000178694725 0.0172835344" size="0.0115 0.0151000004 0.0197000003" rgba="0.66 0.77 0.82 1" />
+      </body>
+      <geom name="trunk_collision" type="box" pos="-0.00940737873 5.25265932e-07 0.00129930489" size="0.0448626205 0.0324966088 0.0498825442" rgba="0.66 0.77 0.82 1" />
+    </body>
+  </worldbody>
+  <actuator>
+    <position class="chosen_actuator" name="left_hip_yaw" joint="left_hip_yaw" />
+    <position class="chosen_actuator" name="left_hip_roll" joint="left_hip_roll" />
+    <position class="chosen_actuator" name="left_hip_pitch" joint="left_hip_pitch" />
+    <position class="chosen_actuator" name="left_knee" joint="left_knee" />
+    <position class="chosen_actuator" name="left_ankle" joint="left_ankle" />
+    <position class="chosen_actuator" name="neck_pitch" joint="neck_pitch" />
+    <position class="chosen_actuator" name="head_pitch" joint="head_pitch" />
+    <position class="chosen_actuator" name="head_yaw" joint="head_yaw" />
+    <position class="chosen_actuator" name="head_roll" joint="head_roll" />
+    <position class="chosen_actuator" name="right_hip_yaw" joint="right_hip_yaw" />
+    <position class="chosen_actuator" name="right_hip_roll" joint="right_hip_roll" />
+    <position class="chosen_actuator" name="right_hip_pitch" joint="right_hip_pitch" />
+    <position class="chosen_actuator" name="right_knee" joint="right_knee" />
+    <position class="chosen_actuator" name="right_ankle" joint="right_ankle" />
+  </actuator>
+  <equality />
+</mujoco>

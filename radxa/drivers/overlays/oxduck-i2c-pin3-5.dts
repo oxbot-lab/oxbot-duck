@@ -1,0 +1,42 @@
+// SPDX-License-Identifier: MIT
+/*
+ * Software I2C (i2c-gpio) on 40-pin header pins 3 (SDA, GPIO1_A0) and
+ * 5 (SCL, GPIO1_A1) of Radxa ZERO 3W / 3E (RK3566), for Radxa Official OS (rsdk).
+ *
+ * Why software I2C:
+ *   Pins 3/5 sit on hardware I2C3 mux M0, while the onboard FUSB302 USB-C PD /
+ *   role controller (3-0022) sits on I2C3 mux M1. Enabling hardware i2c3-m0
+ *   disconnects FUSB302. A dedicated i2c-gpio bus on pins 3/5 keeps FUSB302
+ *   intact while hosting both:
+ *     - ReSpeaker 2-Mics Pi HAT V2.0 codec (TLV320AIC3104 @ 0x18)
+ *     - VL53L5CX 8x8 ToF sensor (@ 0x29, wired to the HAT's Grove I2C port J3)
+ */
+
+/dts-v1/;
+/plugin/;
+
+/ {
+	metadata {
+		title = "Oxbot Duck software I2C on header pins 3/5";
+		compatible = "radxa,zero3", "radxa,zero-3w", "rockchip,rk3566";
+		category = "misc";
+		exclusive = "GPIO1_A0", "GPIO1_A1";
+		description = "i2c-gpio (i2c-pin3-5): SDA pin 3, SCL pin 5 (~200 kHz).";
+	};
+
+	fragment@0 {
+		target-path = "/";
+		__overlay__ {
+			i2c-pin3-5 {
+				compatible = "i2c-gpio";
+				/* GPIO1_A0 = pin 3 (SDA), GPIO1_A1 = pin 5 (SCL); 6 = GPIO_OPEN_DRAIN */
+				sda-gpios = <&gpio1 0 6>;
+				scl-gpios = <&gpio1 1 6>;
+				i2c-gpio,delay-us = <2>;	/* ~200 kHz nominal */
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "okay";
+			};
+		};
+	};
+};

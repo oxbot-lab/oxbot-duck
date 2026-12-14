@@ -1,0 +1,235 @@
+{
+  "robot": "XGO-Duck",
+  "calibrated_at": "2026-10-13T11:20:23.688009+08:00",
+  "transport": "Mac USB -> V5",
+  "position_register": "addr 56, 2 bytes little-endian, bit15 = sign (sign-magnitude); values can exceed 4095 or go negative",
+  "ranges": "manual torque-off sweeps to user-comfortable edges; not hard stops",
+  "joints": {
+    "20": {
+      "joint": "left_hip_yaw",
+      "zero_raw": 2245,
+      "direction_sign": -1,
+      "range_raw": [
+        1544,
+        2607
+      ],
+      "range_deg": [
+        -31.8,
+        61.6
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": null
+    },
+    "21": {
+      "joint": "left_hip_roll",
+      "zero_raw": 1729,
+      "direction_sign": -1,
+      "range_raw": [
+        1459,
+        1999
+      ],
+      "range_deg": [
+        -23.7,
+        23.7
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": null
+    },
+    "22": {
+      "joint": "left_hip_pitch",
+      "zero_raw": 2204,
+      "direction_sign": -1,
+      "range_raw": [
+        2029,
+        4889
+      ],
+      "range_deg": [
+        -236.0,
+        15.4
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": "Position register read continuously past 4095 (up to 4889, no wrap). Joint range crosses the single-turn 4095/0 boundary; control code must unwrap relative to zero and goal writes >4095 need checking, or re-seat the horn."
+    },
+    "23": {
+      "joint": "left_knee",
+      "zero_raw": 2005,
+      "direction_sign": -1,
+      "range_raw": [
+        1478,
+        3259
+      ],
+      "range_deg": [
+        -110.2,
+        46.3
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": null
+    },
+    "24": {
+      "joint": "left_ankle",
+      "zero_raw": 2378,
+      "direction_sign": -1,
+      "range_raw": [
+        1817.0,
+        2971.0
+      ],
+      "range_deg": [
+        -52.1,
+        49.3
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": null
+    },
+    "10": {
+      "joint": "right_hip_yaw",
+      "zero_raw": 2423,
+      "direction_sign": -1,
+      "range_raw": [
+        1996.0,
+        3265
+      ],
+      "range_deg": [
+        -74.0,
+        37.5
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": null
+    },
+    "11": {
+      "joint": "right_hip_roll",
+      "zero_raw": 1969,
+      "direction_sign": -1,
+      "range_raw": [
+        1697,
+        2233
+      ],
+      "range_deg": [
+        -23.2,
+        23.9
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": null
+    },
+    "12": {
+      "joint": "right_hip_pitch",
+      "zero_raw": 2234,
+      "direction_sign": -1,
+      "range_raw": [
+        -110.0,
+        2977
+      ],
+      "range_deg": [
+        -65.3,
+        206.1
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": "Range crosses single-turn 0/4095 boundary"
+    },
+    "13": {
+      "joint": "right_knee",
+      "zero_raw": 1859,
+      "direction_sign": -1,
+      "range_raw": [
+        592,
+        2699
+      ],
+      "range_deg": [
+        -73.8,
+        111.4
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": "Backward endpoint was pressed then eased (545 transient -> 631 over 1.3s); 592 is the median of that dwell"
+    },
+    "14": {
+      "joint": "right_ankle",
+      "zero_raw": 1826,
+      "direction_sign": -1,
+      "range_raw": [
+        1137.0,
+        2727
+      ],
+      "range_deg": [
+        -79.2,
+        60.6
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": null
+    },
+    "30": {
+      "joint": "neck_pitch",
+      "zero_raw": 2261,
+      "direction_sign": -1,
+      "range_raw": [
+        1692.0,
+        4036.0
+      ],
+      "range_deg": [
+        -156.0,
+        50.0
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": null
+    },
+    "31": {
+      "joint": "head_pitch",
+      "zero_raw": 2053,
+      "direction_sign": -1,
+      "range_raw": [
+        932.0,
+        2854.0
+      ],
+      "range_deg": [
+        -70.4,
+        98.5
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": null
+    },
+    "32": {
+      "joint": "head_yaw",
+      "zero_raw": 3033,
+      "direction_sign": -1,
+      "range_raw": [
+        1741,
+        4077
+      ],
+      "range_deg": [
+        -91.8,
+        113.6
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": "robot_left endpoint touched and released immediately (not held 2s); upright-forward rest ~2980"
+    },
+    "33": {
+      "joint": "head_roll",
+      "zero_raw": 2106,
+      "direction_sign": -1,
+      "range_raw": [
+        1947,
+        2149
+      ],
+      "range_deg": [
+        -3.8,
+        14.0
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": "Only ~18 deg total; user reports the right side cannot move at all. Model expects +-25 deg. Possible mechanical obstruction in head roll."
+    },
+    "34": {
+      "joint": "mouth",
+      "zero_raw": 1100,
+      "direction_sign": -1,
+      "range_raw": [
+        648,
+        1140
+      ],
+      "range_deg": [
+        -3.5,
+        39.7
+      ],
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "note": "Mouth was opened/closed 3 times; open held ~1.2s at 674-678, closed rests at 1084-1118 (1140 = snap overshoot)"
+    }
+  },
+  "renumbered": "leg keys swapped from the old numbering (left leg 10-14) to the official microduck's (left leg 20-24, right leg 10-14) by tools/renumber_ids.py; values unchanged"
+}

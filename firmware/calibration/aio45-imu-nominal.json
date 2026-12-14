@@ -1,0 +1,32 @@
+{
+  "valid": true,
+  "created_at_utc": "2026-11-25",
+  "source": "Design mounting transform for a level FLOW AIO45 rotated 45 degrees about the vertical axis. The nominal gyro bias is zero; measure the bias for each board.",
+  "frame": {
+    "x": "forward",
+    "y": "left",
+    "z": "up"
+  },
+  "rotation_sensor_to_body": [
+    [
+      0.7071067811865476,
+      0.7071067811865476,
+      0.0
+    ],
+    [
+      -0.7071067811865476,
+      0.7071067811865476,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "gyro_bias_dps_sensor": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

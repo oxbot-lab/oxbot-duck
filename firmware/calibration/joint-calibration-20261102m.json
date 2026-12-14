@@ -1,0 +1,250 @@
+{
+  "robot": "XGO-Duck",
+  "calibrated_at": "2026-11-02T17:20:00+08:00",
+  "transport": "Mac USB -> AIO45",
+  "position_register": "addr 56, 2 bytes little-endian, bit15 = sign (sign-magnitude); values can exceed 4095 or go negative",
+  "zero_source": "Reference zero-pose measurements on an AIO45 build. See each joint for its measured zero, direction and limits.",
+  "ranges": "this duck's measured hard stops less 5 deg where measured (legs except hip pitch); elsewhere the first duck's range relative to its zero, moved to this duck's zero (hip pitch, head); 2026-11-02 m: hip pitch and head re-measured by hand on this duck, see range_source",
+  "joints": {
+    "10": {
+      "joint": "left_hip_yaw",
+      "zero_raw": 1714,
+      "direction_sign": -1,
+      "range_raw": [
+        619,
+        3026
+      ],
+      "range_deg": [
+        -115.3,
+        96.3
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 10、11 外壳俯视长边平行"
+    },
+    "11": {
+      "joint": "left_hip_roll",
+      "zero_raw": 1809,
+      "direction_sign": -1,
+      "range_raw": [
+        1601,
+        2022
+      ],
+      "range_deg": [
+        -18.7,
+        18.3
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 从正面看 13、14 外壳长边竖直（与 21 对称偏约 4°）"
+    },
+    "12": {
+      "joint": "left_hip_pitch",
+      "zero_raw": 974,
+      "direction_sign": -1,
+      "range_raw": [
+        100,
+        1997
+      ],
+      "range_deg": [
+        -89.9,
+        76.8
+      ],
+      "range_source": "own stops: none structural, only wires (hand-measured 2026-11-02); window = sim range, 100 from the read seam",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 回中后重定：12 外壳长边与躯干平行"
+    },
+    "13": {
+      "joint": "left_knee",
+      "zero_raw": 1710,
+      "direction_sign": -1,
+      "range_raw": [
+        969,
+        3078
+      ],
+      "range_deg": [
+        -120.3,
+        65.1
+      ],
+      "range_source": "own stops less 5 deg; shifted with zero 2026-10-31 (servo re-centred)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 回中后重定：13、14 外壳长边平行"
+    },
+    "14": {
+      "joint": "left_ankle",
+      "zero_raw": 2683,
+      "direction_sign": -1,
+      "range_raw": [
+        1824,
+        3500
+      ],
+      "range_deg": [
+        -71.8,
+        75.5
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 小腿与鞋垂直"
+    },
+    "20": {
+      "joint": "right_hip_yaw",
+      "zero_raw": 2269,
+      "direction_sign": -1,
+      "range_raw": [
+        1208,
+        3405
+      ],
+      "range_deg": [
+        -99.9,
+        93.3
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 20、21 外壳俯视长边平行"
+    },
+    "21": {
+      "joint": "right_hip_roll",
+      "zero_raw": 3673,
+      "direction_sign": -1,
+      "range_raw": [
+        3452,
+        3905
+      ],
+      "range_deg": [
+        -20.4,
+        19.4
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 从正面看 23、24 外壳长边竖直"
+    },
+    "22": {
+      "joint": "right_hip_pitch",
+      "zero_raw": 882,
+      "direction_sign": -1,
+      "range_raw": [
+        100,
+        1905
+      ],
+      "range_deg": [
+        -89.9,
+        68.7
+      ],
+      "range_source": "own stops: none structural, only wires (hand-measured 2026-11-02); window = sim range, 100 from the read seam",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 回中后重定：22 外壳长边与躯干平行；当时读数 4978 是多转一圈，单圈 = 4978 − 4096；待断电重启后核对"
+    },
+    "23": {
+      "joint": "right_knee",
+      "zero_raw": 3234,
+      "direction_sign": -1,
+      "range_raw": [
+        1868,
+        3995
+      ],
+      "range_deg": [
+        -66.9,
+        120.1
+      ],
+      "range_source": "own stops less 5 deg; shifted with zero 2026-10-31 (servo re-centred); clipped 100 from the 0/4095 seam (shifted 1868..4030)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 回中后重定：23、24 外壳长边平行"
+    },
+    "24": {
+      "joint": "right_ankle",
+      "zero_raw": 1303,
+      "direction_sign": -1,
+      "range_raw": [
+        493,
+        2138
+      ],
+      "range_deg": [
+        -73.4,
+        71.2
+      ],
+      "range_source": "own stops less 5 deg",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 小腿与鞋垂直"
+    },
+    "30": {
+      "joint": "neck_pitch",
+      "zero_raw": 2241,
+      "direction_sign": -1,
+      "range_raw": [
+        1844,
+        3264
+      ],
+      "range_deg": [
+        -89.9,
+        34.9
+      ],
+      "range_source": "own stops less 5 deg (hand-measured 2026-11-02), within sim range",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-11-02: 先按脖子与支架平行时读数 3128 推算 2104；锁定零点后向前修正 12°，以颈部与躯干垂直为准，最终读数 2241"
+    },
+    "31": {
+      "joint": "head_pitch",
+      "zero_raw": 1524,
+      "direction_sign": -1,
+      "range_raw": [
+        501,
+        2546
+      ],
+      "range_deg": [
+        -89.8,
+        89.9
+      ],
+      "range_source": "own stops less 5 deg (hand-measured 2026-11-02), within sim range",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-11-02: 头底绿色底板与脖子舵机长边垂直时读数 1524（模型零点时头底与脖子垂直）；10-29 站姿下看头平定的是 1560，差 3°"
+    },
+    "32": {
+      "joint": "head_yaw",
+      "zero_raw": 1998,
+      "direction_sign": -1,
+      "range_raw": [
+        1343,
+        3823
+      ],
+      "range_deg": [
+        -160.4,
+        57.6
+      ],
+      "range_source": "own stops less 5 deg (hand-measured 2026-11-02), within sim range",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 头正对前方时读数 1998"
+    },
+    "33": {
+      "joint": "head_roll",
+      "zero_raw": 2139,
+      "direction_sign": -1,
+      "range_raw": [
+        2026,
+        2203
+      ],
+      "range_deg": [
+        -5.6,
+        9.9
+      ],
+      "range_source": "own stops less 5 deg (hand-measured 2026-11-02), within sim range",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 头左右放平时读数 2139"
+    },
+    "34": {
+      "joint": "mouth",
+      "zero_raw": 1099,
+      "direction_sign": -1,
+      "range_raw": [
+        647,
+        1139
+      ],
+      "range_deg": [
+        -3.5,
+        39.7
+      ],
+      "range_source": "first duck relative; shifted with zero 2026-11-02 (995 -> 1099)",
+      "angle_formula": "deg = sign * (raw - zero_raw) * 360 / 4095",
+      "zero_note": "2026-10-31: 嘴合紧读数 1110，零点取松约 1°（不顶着用力）"
+    }
+  }
+}

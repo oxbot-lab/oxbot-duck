@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-ssr/
+/public/robot/
+/public/assembly-tutorial/
+/cdn/
+coverage/
+*.tsbuildinfo
+.DS_Store

@@ -1,0 +1,42 @@
+.developer-doc { min-width: 0; line-height: 1.65; }
+/* 文档里的标题要比正文（16 px）大：卡片的 h2、h3 是给设置卡片用的小标题 */
+.developer-doc h1 { font-size: 24px; margin: 0 0 .6em; letter-spacing: -.01em; }
+.developer-doc h2 { font-size: 19px; margin: 1.45em 0 .5em; }
+.developer-doc h3 { font-size: 16px; margin: 1.2em 0 .4em; }
+.developer-doc nav { display: flex; flex-wrap: wrap; gap: 1em; }
+.developer-doc [aria-current="page"] { font-weight: 700; }
+.developer-doc figure { margin: 1em 0; }
+.developer-doc img { display: block; width: 100%; max-height: 26rem; object-fit: contain; background: white; border-radius: 8px; }
+.developer-doc figcaption { margin-top: .4em; }
+.doc-figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1rem; }
+/* break-word：一个词（编号 107、常量名 IMU_UNUSABLE）不在中间断开，每一列至少有最长的那个词那么宽。
+   写成 anywhere 的话，表格算最窄宽度时会当成每个字符都能断，窄的列被挤成一两个字符宽 */
+.developer-doc table { width: 100%; border-collapse: collapse; overflow-wrap: break-word; }
+.developer-doc th, .developer-doc td { white-space: normal; padding: .55em; text-align: start; vertical-align: top; border-bottom: 1px solid var(--hairline); }
+.developer-doc li { margin-block: .65em; }
+.developer-doc summary { cursor: pointer; margin-top: 1em; }
+.developer-doc pre { overflow-x: auto; padding: 1em; background: var(--well); border-radius: 8px; font-size: 12px; line-height: 1.5; }
+
+/* 通信协议一章的图：字节条、连线、要点、四步 */
+.developer-doc .byte-strip { display: flex; flex-wrap: wrap; gap: 10px 8px; margin: .8em 0 1em; }
+.developer-doc .byte-cell { display: flex; flex-direction: column; align-items: center; gap: .3em; min-width: 4.5em; max-width: 11em; }
+.developer-doc .byte-cell code { padding: .45em .7em; border-radius: 8px; background: var(--well); border: 1px solid var(--well-ring); font-size: 15px; white-space: nowrap; }
+.developer-doc .byte-cell.open code { border-style: dashed; border-color: var(--faint); color: var(--muted); }
+.developer-doc .byte-cell span { font-size: 12px; text-align: center; line-height: 1.3; }
+.developer-doc .byte-cell small { font-size: 11px; color: var(--muted); text-align: center; line-height: 1.3; }
+.developer-doc .byte-forms { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 0 1.5rem; }
+.developer-doc .lines { display: grid; grid-template-columns: auto minmax(5em, 1fr) auto; gap: .7em 1em; align-items: end; max-width: 26em; margin: 1em 0; }
+.developer-doc .lines strong { font-size: 13px; }
+.developer-doc .lines strong:nth-child(3) { text-align: end; }
+.developer-doc .lines code { font-size: 15px; }
+.developer-doc .lines code:nth-child(3n) { text-align: end; }
+.developer-doc .line { position: relative; min-height: 1.4em; padding-bottom: .2em; border-bottom: 2px solid var(--muted); font-size: 12px; color: var(--muted); text-align: center; }
+.developer-doc .line.right::after, .developer-doc .line.left::before { content: ''; position: absolute; bottom: -6px; border: 5px solid transparent; }
+.developer-doc .line.right::after { right: -2px; border-right-width: 0; border-left: 9px solid var(--muted); }
+.developer-doc .line.left::before { left: -2px; border-left-width: 0; border-right: 9px solid var(--muted); }
+.developer-doc .facts { display: flex; flex-wrap: wrap; gap: .5em; padding: 0; list-style: none; }
+.developer-doc .facts li { margin: 0; padding: .2em .8em; border-radius: 999px; background: var(--well); border: 1px solid var(--well-ring); font-size: 13px; }
+.developer-doc .flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: .75rem; padding: 0; list-style: none; counter-reset: step; }
+.developer-doc .flow li { display: flex; flex-direction: column; gap: .3em; margin: 0; padding: .8em .9em; border-radius: 12px; background: var(--well); border: 1px solid var(--well-ring); counter-increment: step; }
+.developer-doc .flow li::before { content: counter(step); font-weight: 700; color: var(--red-deep); }
+.developer-doc .flow span { font-size: 13px; color: var(--muted); line-height: 1.45; }

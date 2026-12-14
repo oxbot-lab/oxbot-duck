@@ -1,0 +1,297 @@
+/* 视觉：浅灰白底（深色时深灰偏紫）、四团缓慢漂移的柔和色块、液态玻璃卡片、Oxbot 红的胶囊主按钮。
+   颜色和材质都集中在这里，页面样式在 app.css。
+
+   颜色只在下面的 :root 里定义（test/theme.test.ts 检查 app.css 和这里的组件样式不写死颜色）。
+   随浅色、深色变的写成 light-dark(浅色, 深色)：<html> 没有 data-theme 时跟随系统，有就按它（src/ui/theme.ts）。
+   两种模式一样的直接写值（品牌红、红色按钮上的高光、状态点、loading 的遮罩）。 */
+
+:root {
+  color-scheme: light dark;
+
+  /* 字和线 */
+  --bg: light-dark(#f3f4f8, #121319);
+  --ink: light-dark(#1d1e26, #ecedf3);
+  --muted: light-dark(#6a6c7b, #a2a4b3);
+  /* 小字（11–12 px）也要在浅底上看得清：浅色的 faint、nav-ink 不能再淡；锁着的菜单项还能点进去看原因，深色时也不能太暗 */
+  --faint: light-dark(#707281, #7f8191);
+  --nav-ink: light-dark(#6a6c7b, #9597a7);
+  --locked: light-dark(#8a8c9b, #7a7c8c);
+  --hairline: light-dark(rgba(29, 30, 38, .08), rgba(255, 255, 255, .08));
+  --brand-divider: light-dark(rgba(29, 30, 38, .18), rgba(255, 255, 255, .2));
+  --center-line: light-dark(rgba(29, 30, 38, .25), rgba(255, 255, 255, .3));
+  --center-line-strong: light-dark(rgba(29, 30, 38, .35), rgba(255, 255, 255, .4));
+
+  /* 品牌红：两种模式一样，是纯色（标定页的三维模型从 JS 读它，读不了 light-dark） */
+  --red: #e51d2d;
+  /* 白底、深底上当字用的红：深色时亮一点才看得清 */
+  --red-deep: light-dark(#c4122a, #ff6672);
+  --red-tint: light-dark(rgba(229, 29, 45, .1), rgba(240, 48, 63, .18));
+  --red-line: light-dark(rgba(229, 29, 45, .18), rgba(255, 102, 114, .3));
+  --red-line-strong: light-dark(rgba(229, 29, 45, .25), rgba(255, 102, 114, .36));
+  --red-tint-strong: light-dark(rgba(229, 29, 45, .22), rgba(240, 48, 63, .32));
+  --red-focus: light-dark(rgba(229, 29, 45, .42), rgba(255, 102, 114, .6));
+  --red-invalid: light-dark(rgba(229, 29, 45, .6), rgba(255, 102, 114, .75));
+  --red-ring: light-dark(rgba(229, 29, 45, .55), rgba(255, 102, 114, .6));
+  --red-glow: rgba(229, 29, 45, .45);
+  /* 实心红按住、悬停时深一点：两种模式一样 */
+  --red-press: #c4122a;
+
+  /* 红色按钮（主按钮、选中的 chip、进度条）：两种模式一样 */
+  --accent-top: #f2394b;
+  --accent-bottom: #e01a2c;
+  --accent-top-hover: #f54456;
+  --accent-bottom-hover: #e51d2d;
+  --accent-sheen: rgba(255, 255, 255, .16);
+  --accent-sheen-hover: rgba(255, 255, 255, .2);
+  --accent-edge: rgba(255, 255, 255, .5);
+  --accent-ring: rgba(255, 255, 255, .12);
+  --accent-lip: rgba(120, 0, 20, .16);
+  --accent-glow: rgba(229, 29, 45, .75);
+  --on-accent: #fff;
+  --disabled-fill: light-dark(#9a9fae, #4b4d5a);
+  --disabled-edge: light-dark(rgba(255, 255, 255, .35), rgba(255, 255, 255, .1));
+
+  /* 松力按钮 */
+  --stop-bg: light-dark(rgba(255, 228, 231, .92), rgba(240, 48, 63, .16));
+  --stop-bg-hover: light-dark(#ffd6db, rgba(240, 48, 63, .26));
+  --stop-ring: light-dark(rgba(229, 29, 45, .28), rgba(255, 102, 114, .35));
+  --stop-glow: light-dark(rgba(229, 29, 45, .6), rgba(0, 0, 0, .4));
+
+  /* 结果的颜色 */
+  --ok: light-dark(#1d8a55, #3fcf8e);
+  --warn: light-dark(#b26a00, #f0b04a);
+  --bad: light-dark(#b3141f, #ff6b73);
+  --warn-ink: light-dark(#8a5200, #f0b04a);
+  --error-bg: light-dark(rgba(255, 236, 238, .85), rgba(240, 48, 63, .15));
+  --warn-bg: light-dark(rgba(255, 244, 222, .88), rgba(240, 160, 32, .13));
+  --warn-line: light-dark(rgba(240, 160, 32, .25), rgba(240, 176, 74, .3));
+  --warn-ink-strong: light-dark(#7a4a00, #f5c67e);
+  --warn-tint: light-dark(rgba(240, 160, 32, .14), rgba(240, 176, 74, .18));
+  --consent-bg: light-dark(rgba(255, 244, 222, .7), rgba(240, 160, 32, .1));
+  --ok-bg: light-dark(rgba(228, 246, 236, .9), rgba(63, 207, 142, .13));
+  --ok-line: light-dark(rgba(29, 138, 85, .2), rgba(63, 207, 142, .3));
+  --ok-ink-strong: light-dark(#145c3a, #8ce3b9);
+  --ok-tint: light-dark(rgba(29, 138, 85, .12), rgba(63, 207, 142, .16));
+  --ok-tint-strong: light-dark(rgba(29, 138, 85, .16), rgba(63, 207, 142, .22));
+  --ok-ring: light-dark(rgba(29, 138, 85, .45), rgba(63, 207, 142, .5));
+  --ok-surface: light-dark(rgba(240, 250, 244, .6), rgba(63, 207, 142, .07));
+
+  /* 顶栏上连接的状态点：两种模式一样 */
+  --dot-ok: #2fb36e;
+  --dot-ok-ring: rgba(47, 179, 110, .16);
+  --dot-warn: #f0a020;
+  --dot-warn-ring: rgba(240, 160, 32, .18);
+  --dot-demo: #8c7cff;
+  --dot-demo-ring: rgba(140, 124, 255, .18);
+
+  /* 液态玻璃 */
+  --glass-tint: light-dark(rgba(255, 255, 255, .38), rgba(32, 33, 44, .42));
+  --glass-card-tint: light-dark(rgba(255, 255, 255, .5), rgba(32, 33, 44, .55));
+  --glass-bar-tint: light-dark(rgba(250, 250, 253, .55), rgba(28, 29, 39, .62));
+  --glass-solid: light-dark(rgba(250, 250, 253, .96), rgba(28, 29, 39, .96));
+  --glass-sheen: light-dark(rgba(255, 255, 255, .36), rgba(255, 255, 255, .07));
+  --glass-glow: light-dark(rgba(255, 255, 255, .42), rgba(255, 255, 255, .06));
+  --glass-edge: light-dark(rgba(255, 255, 255, .5), rgba(255, 255, 255, .1));
+  --glass-hi: light-dark(#fff, rgba(255, 255, 255, .2));
+  --glass-hi-soft: light-dark(rgba(255, 255, 255, .75), rgba(255, 255, 255, .07));
+  --glass-inner: light-dark(rgba(255, 255, 255, .7), rgba(255, 255, 255, .04));
+  --picker: light-dark(rgba(255, 255, 255, .78), rgba(36, 37, 49, .84));
+
+  /* 阴影和描边 */
+  --ring: light-dark(rgba(24, 26, 48, .07), rgba(255, 255, 255, .06));
+  --shadow: light-dark(rgba(58, 44, 96, .22), rgba(0, 0, 0, .55));
+  --shadow-near: light-dark(rgba(24, 26, 48, .03), rgba(0, 0, 0, .25));
+  --shadow-btn: light-dark(rgba(80, 44, 90, .22), rgba(0, 0, 0, .45));
+  --shadow-btn-strong: light-dark(rgba(80, 44, 90, .3), rgba(0, 0, 0, .5));
+  /* 浮在上面的：顶栏、下拉框点开的列表 */
+  --shadow-float: light-dark(rgba(58, 44, 96, .3), rgba(0, 0, 0, .6));
+  --shadow-chip: light-dark(rgba(29, 30, 60, .08), rgba(0, 0, 0, .3));
+  --inset-ring: light-dark(rgba(29, 30, 60, .06), rgba(255, 255, 255, .07));
+  --inset-ring-faint: light-dark(rgba(29, 30, 60, .035), rgba(255, 255, 255, .04));
+  --inset-ring-strong: light-dark(rgba(29, 30, 60, .08), rgba(255, 255, 255, .1));
+  --inset-shade: light-dark(rgba(29, 30, 60, .08), rgba(0, 0, 0, .35));
+
+  /* 面：凹下去的（菜单底、分段、标签）、凸起来的（白玻璃按钮、菜单选中、分段选中）、淡的（步骤、模型卡片） */
+  --sunken: light-dark(rgba(120, 122, 152, .09), rgba(0, 0, 0, .22));
+  --raised-top: light-dark(rgba(255, 255, 255, .96), rgba(255, 255, 255, .14));
+  --raised-bottom: light-dark(rgba(255, 255, 255, .72), rgba(255, 255, 255, .08));
+  --raised-hover: light-dark(#fff, rgba(255, 255, 255, .18));
+  /* 白玻璃按钮比菜单选中淡一点 */
+  --button-top: light-dark(rgba(255, 255, 255, .92), rgba(255, 255, 255, .12));
+  --button-bottom: light-dark(rgba(255, 255, 255, .66), rgba(255, 255, 255, .06));
+  --raised-hi: light-dark(#fff, rgba(255, 255, 255, .14));
+  --raised-edge: light-dark(rgba(255, 255, 255, .7), rgba(255, 255, 255, .06));
+  --nav-active-glow: light-dark(rgba(255, 220, 228, .45), rgba(240, 48, 63, .14));
+  --rail-hi: light-dark(rgba(255, 255, 255, .85), rgba(255, 255, 255, .04));
+  --soft: light-dark(rgba(255, 255, 255, .42), rgba(255, 255, 255, .05));
+  --soft-strong: light-dark(rgba(255, 255, 255, .55), rgba(255, 255, 255, .08));
+  --soft-hover: light-dark(rgba(255, 255, 255, .85), rgba(255, 255, 255, .13));
+  --tile: light-dark(rgba(255, 255, 255, .5), rgba(255, 255, 255, .06));
+  --option-hover: light-dark(rgba(29, 30, 38, .06), rgba(255, 255, 255, .08));
+  --option-icon-bottom: light-dark(rgba(255, 240, 242, .8), rgba(240, 48, 63, .12));
+  --cutout: light-dark(#fff, #23242d);
+
+  /* 输入框、进度条和滑轨 */
+  --well: light-dark(rgba(255, 255, 255, .48), rgba(0, 0, 0, .24));
+  --well-focus: light-dark(rgba(255, 255, 255, .86), rgba(0, 0, 0, .34));
+  --well-ring: light-dark(rgba(29, 30, 38, .07), rgba(255, 255, 255, .08));
+  --well-inset: light-dark(rgba(29, 30, 38, .04), rgba(0, 0, 0, .3));
+  --track-faint: light-dark(rgba(120, 122, 152, .1), rgba(255, 255, 255, .07));
+  --track: light-dark(rgba(120, 122, 152, .14), rgba(255, 255, 255, .1));
+  --track-strong: light-dark(rgba(120, 122, 152, .2), rgba(255, 255, 255, .16));
+  --mark-ring: light-dark(rgba(120, 122, 152, .3), rgba(255, 255, 255, .24));
+  --knob-top: light-dark(#fff, #4a4c59);
+  --knob-bottom: light-dark(#eceef4, #353642);
+  --knob-shadow: light-dark(rgba(30, 32, 60, .2), rgba(0, 0, 0, .5));
+
+  /* 背景的四团色块：深色时调暗 */
+  --blob-rose: light-dark(#ff8fa1, #9a2a45);
+  --blob-rose-mid: light-dark(#ffb3c0, #6a1f35);
+  --blob-blue: light-dark(#9db3ff, #2c47a8);
+  --blob-blue-mid: light-dark(#c3d0ff, #1e2f6e);
+  --blob-peach: light-dark(#ffc19f, #8f4a28);
+  --blob-peach-mid: light-dark(#ffd9c4, #5c321d);
+  --blob-lilac: light-dark(#d3b9ff, #5f3fa6);
+  --blob-lilac-mid: light-dark(#e4d5ff, #3e2a70);
+
+  /* Oxbot 的 loading：专门设计的，两种模式一样 */
+  --scrim: rgba(0, 0, 0, .2);
+  /* 遮罩上那行字的底：浅色页面上 20% 的遮罩托不住白字 */
+  --scrim-label: rgba(0, 0, 0, .5);
+  --on-scrim: #fff;
+
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --spring: cubic-bezier(.3, 1.4, .5, 1);
+  --radius-card: 28px;
+  --radius-well: 16px;
+  /* 整页放大的倍数（下面 html 的 zoom）。改它要一起改 app.css 里 @media 的宽度，那里写的是乘过它的数 */
+  --page-zoom: 1.2;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+/* 顶栏的按钮选过浅色或深色（src/ui/theme.ts）：按选的来，输入框、滚动条、复选框也跟着 */
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+/* 整页放大到 120%（原来的字和控件太小）。Chrome 的 zoom 会把 vh 也放大，所以整屏高度要除以 --page-zoom；
+   @media 的宽度量的是没放大的窗口；鼠标坐标和放大后的屏幕像素一致（src/ui/zoom.ts 换算）。 */
+html { zoom: var(--page-zoom); }
+
+* { box-sizing: border-box; }
+/* body 不设背景：:root 有背景时 body 的背景不会传到画布，会盖住 z-index 为 -1 的背景色块 */
+body { margin: 0; min-width: 300px; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+button, input, select { transition: background-color .2s, box-shadow .2s, color .2s, transform .35s var(--spring), opacity .2s; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+/* 正文里的链接：跟主题走，不用浏览器默认的蓝、紫 */
+a { color: var(--red-deep); text-underline-offset: 2px; }
+svg { display: block; flex-shrink: 0; }
+
+/* ---------- 背景色块：让玻璃的边缘有东西可折 ---------- */
+.ambient { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; background: var(--bg); }
+.blob { position: absolute; border-radius: 50%; will-change: transform; }
+.blob-rose { width: 52vmax; height: 52vmax; left: -14vmax; top: 30vh; opacity: .5;
+  background: radial-gradient(closest-side, var(--blob-rose), var(--blob-rose-mid) 48%, transparent); animation: drift-rose 26s ease-in-out infinite alternate; }
+.blob-blue { width: 48vmax; height: 48vmax; right: -12vmax; top: -16vmax; opacity: .55;
+  background: radial-gradient(closest-side, var(--blob-blue), var(--blob-blue-mid) 50%, transparent); animation: drift-blue 30s ease-in-out infinite alternate; }
+.blob-peach { width: 36vmax; height: 36vmax; right: 6vw; bottom: -18vmax; opacity: .5;
+  background: radial-gradient(closest-side, var(--blob-peach), var(--blob-peach-mid) 50%, transparent); animation: drift-peach 24s ease-in-out infinite alternate; }
+.blob-lilac { width: 28vmax; height: 28vmax; left: 30vw; top: -6vmax; opacity: .42;
+  background: radial-gradient(closest-side, var(--blob-lilac), var(--blob-lilac-mid) 50%, transparent); animation: drift-lilac 22s ease-in-out infinite alternate; }
+@keyframes drift-rose { to { transform: translate(18vw, -14vh) scale(1.1); } }
+@keyframes drift-blue { to { transform: translate(-16vw, 26vh) scale(.92); } }
+@keyframes drift-peach { to { transform: translate(-22vw, -18vh) scale(1.15); } }
+@keyframes drift-lilac { to { transform: translate(12vw, 30vh) scale(1.2); } }
+
+/* ---------- 液态玻璃：::before 磨砂和着色，::after 高光边 ---------- */
+.liquid { --tint: var(--glass-tint); --blur: 18px; position: relative; isolation: isolate; }
+.liquid::before, .liquid::after { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; }
+.liquid::before {
+  background: linear-gradient(165deg, var(--glass-sheen), transparent 40%), var(--tint);
+  -webkit-backdrop-filter: blur(var(--blur)) saturate(1.8);
+  backdrop-filter: blur(var(--blur)) saturate(1.8);
+}
+.liquid::after {
+  box-shadow: inset 0 0 0 1px var(--glass-edge),
+    inset 1.5px 1.5px 1px -1px var(--glass-hi), inset -1.5px -1.5px 1px -1px var(--glass-hi-soft),
+    inset 0 0 22px -8px var(--glass-inner);
+}
+@media (hover: hover) and (pointer: fine) {
+  /* 鼠标移动时，玻璃表面有一层跟随的光泽（app.tsx 更新 --px、--py） */
+  .liquid::before {
+    background: radial-gradient(circle 280px at var(--px, -999px) var(--py, -999px), var(--glass-glow), transparent) fixed,
+      linear-gradient(165deg, var(--glass-sheen), transparent 40%), var(--tint);
+  }
+}
+
+.glass-card {
+  --tint: var(--glass-card-tint); --blur: 22px;
+  border-radius: var(--radius-card);
+  box-shadow: 0 0 0 .5px var(--ring), 0 2px 6px var(--shadow-near), 0 26px 60px -20px var(--shadow);
+}
+
+/* ---------- 按钮 ---------- */
+.btn {
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; padding: 0 20px; border: 0; border-radius: 999px; font-size: 14px; font-weight: 600; white-space: nowrap;
+}
+.btn:active:not(:disabled) { transform: scale(.97); }
+.btn:disabled { cursor: not-allowed; opacity: .55; }
+/* 红色玻璃：顶上亮边、底下深一点的唇、带颜色的软阴影 */
+.btn-primary {
+  color: var(--on-accent); letter-spacing: .02em;
+  background: linear-gradient(180deg, var(--accent-sheen), transparent 55%), linear-gradient(180deg, var(--accent-top), var(--accent-bottom));
+  box-shadow: inset 0 1px 0 var(--accent-edge), inset 0 0 0 1px var(--accent-ring), inset 0 -3px 8px var(--accent-lip),
+    0 12px 26px -12px var(--accent-glow);
+}
+.btn-primary:hover:not(:disabled) { background: linear-gradient(180deg, var(--accent-sheen-hover), transparent 55%), linear-gradient(180deg, var(--accent-top-hover), var(--accent-bottom-hover)); }
+.btn-primary:disabled { background: var(--disabled-fill); box-shadow: inset 0 1px 0 var(--disabled-edge); opacity: 1; }
+.btn-glass {
+  color: var(--ink);
+  background: linear-gradient(180deg, var(--button-top), var(--button-bottom));
+  box-shadow: inset 0 1px 0 var(--raised-hi), inset 0 0 0 1px var(--inset-ring), 0 1px 2px var(--shadow-chip), 0 8px 18px -10px var(--shadow-btn);
+}
+.btn-glass:hover:not(:disabled) { background: var(--raised-hover); }
+.btn-quiet { color: var(--muted); background: transparent; padding: 0 12px; }
+.btn-quiet:hover:not(:disabled) { color: var(--ink); background: var(--soft-strong); }
+/* 删东西：和不起眼的按钮一样轻，但是红字，和旁边灰掉的"已安装"分得开 */
+.btn-danger { color: var(--red-deep); background: transparent; padding: 0 12px; }
+.btn-danger:hover:not(:disabled) { background: var(--red-tint); }
+/* 松力：淡红底、红字、红方块（duck-onboard 网页上用户选的样式）；松着力时浅灰（calm） */
+.btn-stop {
+  /* 按下以后字会变（松力中… / 已松力 / 本来就松着），宽度别跟着跳，免得把"断开"挤来挤去 */
+  min-width: 8.5em;
+  color: var(--red-deep); background: var(--stop-bg);
+  box-shadow: inset 0 0 0 1px var(--stop-ring), 0 8px 20px -12px var(--stop-glow);
+}
+.btn-stop:hover:not(:disabled) { background: var(--stop-bg-hover); }
+.btn-stop .stop-square { width: 11px; height: 11px; border-radius: 2px; background: var(--red); }
+/* 已经松着力：浅灰，和别的轻按钮一样不抢眼；上了力变回红的 */
+.btn-stop.calm { color: var(--muted); background: var(--soft-strong); box-shadow: inset 0 0 0 1px var(--hairline); }
+.btn-stop.calm:hover:not(:disabled) { color: var(--ink); background: var(--soft-hover); }
+.btn-stop.calm .stop-square { background: currentColor; }
+/* 松力没收到板子的确认：实心红底，比平时更显眼 */
+.btn-stop.failed { color: var(--on-accent); background: var(--red); }
+.btn-stop.failed:hover:not(:disabled) { background: var(--red-press); }
+.btn-stop.failed .stop-square { background: var(--on-accent); }
+
+.spinner { display: inline-block; flex: none; vertical-align: -3px; width: 16px; height: 16px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; clip: rect(0, 0, 0, 0); overflow: hidden; white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  .blob { animation: none; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .liquid::before { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--glass-solid); }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .liquid::before { background: var(--glass-solid); }
+}
